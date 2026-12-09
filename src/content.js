@@ -265,7 +265,7 @@ export const selectedWork = [
           { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno”, as Pepa · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
-          { src: '/images/hamlet.jpg', alt: 'Siyuan in a green coat pointing a finger at an actor in a white gown', caption: 'Hamilton', ratio: '3 / 2' },
+          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'Hamilton, as Alexander Hamilton', ratio: '3 / 2' },
         ],
       },
       {
