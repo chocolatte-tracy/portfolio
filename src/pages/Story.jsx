@@ -45,7 +45,14 @@ export default function Story() {
               <p className="timeline-where">{t.where}</p>
               <ul>
                 {t.items.map((item, i) => (
-                  <li key={i}>{item}</li>
+                  <li key={i}>
+                    {typeof item === 'string' ? item : (
+                      <>
+                        {item.text}{' '}
+                        <a href={item.href} target="_blank" rel="noreferrer">{item.label} ↗</a>
+                      </>
+                    )}
+                  </li>
                 ))}
               </ul>
             </li>

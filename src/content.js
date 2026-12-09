@@ -426,6 +426,7 @@ export const timeline = [
     items: [
       'Student Council: from Grade 10 affairs minister to Prime Minister, representing about 300 students. Set up mutual-aid boxes with free menstrual products.',
       'Founded the Musical Club and directed The Greatest Showman.',
+      { text: 'Planned the school prom with a small team.', href: 'https://mp.weixin.qq.com/s/TDl8hvUDY2XLCKXuqefjaA', label: 'Recap (WeChat, in Chinese)' },
     ],
   },
   {
@@ -463,7 +464,7 @@ export const storyPhotos = [
   { src: '/images/hosting.jpg', alt: 'Siyuan in a black blazer holding a microphone and cue cards in front of a blue curtain', caption: 'Hosting the arts festival', ratio: '3 / 4' },
   { src: '/images/mulan-huakai-door.jpg', alt: 'Siyuan smiling at the door of Mulan Huakai', caption: 'At the door of Mulan Huakai', ratio: '3 / 4' },
   { src: '/images/nougat.jpg', alt: 'Pieces of freshly cut nougat on a wooden board, with wrapped candies nearby', caption: 'Making nougat together', ratio: '3 / 4' },
-  { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 4' },
+  { src: '/images/prom-planning-team.jpg', alt: 'Siyuan and two friends in prom dresses taking a mirror selfie', caption: 'With the prom planning team', ratio: '3 / 4' },
 ]
 
 // "Drawing & design" on the Story page.
