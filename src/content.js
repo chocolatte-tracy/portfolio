@@ -235,6 +235,7 @@ export const selectedWork = [
       },
       {
         heading: 'Penelope, in “The Challenge”',
+        images: [{ src: '/images/the-challenge.jpg', alt: 'Penelope in a violet gown holding a bow, with the suitors in red sashes behind her', caption: '“The Challenge”: Penelope with the bow, the suitors in red', ratio: '3 / 2' }],
         // DRAFT, condensed from Siyuan's own essay
         paragraphs: [
           'In my high school musical club, I directed “The Challenge” from EPIC: The Musical. At first I pictured Penelope seated on a high platform, looking down at the suitors to show her authority.',
