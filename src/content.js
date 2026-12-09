@@ -258,7 +258,6 @@ export const selectedWork = [
         images: [
           { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga, as Circe · Aug 2024', ratio: '3 / 2' },
           { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games, as Hera · Christmas show, Dec 2024', ratio: '3 / 2' },
-          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'Hamilton, as Alexander Hamilton · May 30, 2025', ratio: '3 / 2' },
           { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
           { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland, as J. M. Barrie · Jan 2026', ratio: '3 / 2' },
           { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
@@ -276,6 +275,15 @@ export const selectedWork = [
         images: [
           { src: '/images/notre-dame-backstage.jpg', alt: 'The cast of Notre-Dame de Paris at curtain call, seen from the wings', caption: 'Notre-Dame de Paris · Oct 19–20, 2024', ratio: '1 / 1' },
           { src: '/images/riverdance-backstage.jpg', alt: 'Riverdance dancers at curtain call, seen through the wings past a stage light', caption: 'Riverdance · Jan 17, 2026', ratio: '1 / 1' },
+        ],
+      },
+      {
+        heading: 'Hamilton, May 2025',
+        paragraphs: ['I played Alexander Hamilton.'],
+        images: [
+          { src: '/images/hamilton-2.jpg', alt: 'Siyuan as Hamilton in a green coat, holding hands with an actor in a cream gown', caption: 'As Alexander Hamilton', ratio: '3 / 2' },
+          { src: '/images/hamilton-3.jpg', alt: 'Siyuan as Hamilton, seen from behind, taking the hand of an actor in a blue gown while the ensemble reaches toward them', caption: 'With the ensemble', ratio: '3 / 2' },
+          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'May 30, 2025', ratio: '3 / 2' },
         ],
       },
       {
