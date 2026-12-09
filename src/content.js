@@ -47,6 +47,7 @@ export const skills = [
       { label: 'Pathways', to: '/work/pathways' },
       { label: 'ScooterTrace', to: '/more#scootertrace' },
       { label: 'Illini Day', to: '/more#illini-day' },
+      { label: 'iSense', to: '/work/isense' },
     ],
   },
   {
@@ -63,9 +64,18 @@ export const skills = [
     ],
   },
   {
+    group: 'Creating',
+    items: ['Acting', 'Writing in Chinese and English', 'Pencil drawing', 'Publicity design', 'Stage lighting cues'],
+    usedIn: [
+      { label: 'Theater', to: '/work/theater' },
+      { label: 'Writing', to: '/story#writing' },
+      { label: 'Drawing', to: '/story#drawing' },
+    ],
+  },
+  {
     group: 'Languages',
-    items: ['Mandarin (native)', 'English (fluent)'],
-    usedIn: [],
+    items: ['Mandarin (native)', 'English (fluent)', 'Backstage translation'],
+    usedIn: [{ label: 'Translation volunteer', to: '/work/theater#translation-volunteer-backstage' }],
   },
 ]
 

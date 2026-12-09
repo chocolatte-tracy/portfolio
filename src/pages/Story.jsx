@@ -62,7 +62,7 @@ export default function Story() {
         </ol>
       </section>
 
-      <section className="page-section">
+      <section id="writing" className="page-section">
         <h2>Writing</h2>
         <ul className="writing-list">
           {pieces.map((w) => (
