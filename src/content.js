@@ -13,7 +13,7 @@
 
 // While true, every photo that hasn't been added yet shows as a framed empty slot.
 // Set to false before submitting: empty slots then disappear (the rubric says no placeholders).
-export const SHOW_PHOTO_SLOTS = true
+export const SHOW_PHOTO_SLOTS = false
 
 export const person = {
   name: 'Siyuan Wang',
