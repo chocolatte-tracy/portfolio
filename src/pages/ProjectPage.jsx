@@ -4,6 +4,21 @@ import { hasText } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 import NotFound from './NotFound.jsx'
 
+// Screenshots and photos: put files in /public/images and list them in content.js
+// as images: [{ src: '/images/pathways-plan.png', alt: '...', caption: '...' }]
+export function Figures({ images }) {
+  return (
+    <div className="figures">
+      {images.map((img) => (
+        <figure key={img.src}>
+          <img src={img.src} alt={img.alt} loading="lazy" />
+          {img.caption && <figcaption>{img.caption}</figcaption>}
+        </figure>
+      ))}
+    </div>
+  )
+}
+
 // One template for every Selected Work page. The words come from content.js.
 export default function ProjectPage() {
   const { slug } = useParams()
@@ -64,6 +79,7 @@ export default function ProjectPage() {
             {s.paragraphs?.map((p, i) => (
               <p key={i}>{p}</p>
             ))}
+            {hasText(s.images) && <Figures images={s.images} />}
             {hasText(s.list) && (
               <ul>
                 {s.list.map((item, i) => (

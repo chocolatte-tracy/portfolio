@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
+import Cursor from './components/Cursor.jsx'
 import Home from './pages/Home.jsx'
 import Story from './pages/Story.jsx'
 import ProjectPage from './pages/ProjectPage.jsx'
@@ -48,6 +49,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
+      <Cursor />
     </>
   )
 }

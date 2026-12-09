@@ -37,22 +37,29 @@ export const skills = [
   {
     group: 'Building tools',
     items: ['React', 'TypeScript', 'Vite', 'Vitest', 'Firebase', 'Leaflet', 'three.js', 'GSAP', 'Building with AI coding tools'],
-    evidence: 'Pathways, ScooterTrace',
+    usedIn: [
+      { label: 'Pathways', to: '/work/pathways' },
+      { label: 'ScooterTrace', to: '/more#scootertrace' },
+      { label: 'Illini Day', to: '/more#illini-day' },
+    ],
   },
   {
     group: 'Research',
     items: ['Survey design', 'Adapting attitude scales', 'Scenario-based questions', 'SPSS', 'Literature review'],
-    evidence: 'Marital rape survey study',
+    usedIn: [{ label: 'Legal Awareness Study', to: '/work/marital-rape-study' }],
   },
   {
     group: 'Making things with people',
     items: ['Directing', 'Rehearsal workshops', 'Producing shows', 'Event planning', 'Running a student café'],
-    evidence: 'Theater, Coffee Station',
+    usedIn: [
+      { label: 'Theater', to: '/work/theater' },
+      { label: 'Coffee Station', to: '/more#coffee-station' },
+    ],
   },
   {
     group: 'Languages',
     items: ['Mandarin (native)', 'English (fluent)'],
-    evidence: '',
+    usedIn: [],
   },
 ]
 
@@ -284,6 +291,26 @@ export const writing = [
     ],
   },
   {
+    slug: 'penelope',
+    // DRAFT title; the text below is Siyuan's own essay, verbatim.
+    title: 'Looking for Penelope',
+    kind: 'Essay',
+    intro: 'On Penelope, Boccaccio, Margaret Atwood, and directing “The Challenge” from EPIC: The Musical.',
+    paragraphs: [
+      'I had always known Penelope as the woman who waited.',
+      'She waited for her husband to return, for her son to grow up, weaving by day and unraveling her work by night to delay the suitors. In high school, I found little interest in her story. I preferred strong, independent female protagonists who succeeded without relying on anyone else. Penelope seemed merely a faithful wife.',
+      'That changed during Leading by Example, a humanities course I took at Barnard College. Our professor introduced Boccaccio’s Concerning Famous Women, in which he praised Penelope’s intelligence and cunning (astutia), alongside her chastity.',
+      'Boccaccio had not changed Penelope’s story, but he had changed where I directed my attention; my professor offered another interpretation without telling us how to judge her. I began searching for Penelope’s agency: what choices could she make within her long years of waiting? Yet I also questioned myself. Why did she have to be intelligent or independent for me to admire her? Was I simply replacing one standard for defining her with another?',
+      'Later, while discussing EPIC: The Musical, my professor recommended Margaret Atwood’s The Penelopiad, which retells the story through Penelope’s and her maids’ voices. I began to ask whose perspectives my own reading had left out.',
+      'A year later, I directed “The Challenge” from EPIC in my musical club. Through three workshops with everyone involved, I continued exploring Penelope’s agency, this time through performance.',
+      'Initially, I envisioned her seated on an elevated platform, looking down upon the suitors to convey her authority. But the actress playing Penelope pointed out that, despite being queen, she lacked the power to drive them away. Perhaps her determination arose precisely from her isolation.',
+      'We kept the platform but had Penelope confront the suitors before gradually ascending the steps. Our lighting designer proposed a spotlight on Penelope, contrasting with the red-lit space occupied by the suitors. For her ending pose, she faced the audience, with determination, uncertainty, love, and emotions we could not fully define.',
+      'This was not the Penelope I had first imagined. The actress’s interpretation reshaped the staging; the lighting designer’s ideas enriched her portrayal. Together, we created a Penelope that no single interpretation could fully capture. When she looked toward the audience, what Penelope did they see?',
+      'Throughout these workshops, we were searching for Penelope’s agency. I had first tried to express it through her authority. Together, we found her agency is in the choices she made within constraints she couldn’t escape. And while searching for her agency, we were also exercising our own.',
+      'I had previously understood my club as a team with divided responsibilities, working toward a shared goal. But who gets to define that goal? In our workshops, each member’s interpretation helped shape the production, and our shared vision evolved through our discussions.',
+    ],
+  },
+  {
     slug: 'field-note',
     title: 'Field Note: Mulan Huakai',
     kind: 'Field note',
@@ -300,5 +327,40 @@ export const writing = [
     intro: 'On Old Tao’s Peach Blossom Land and Jiang Binliu’s Shanghai of 1948.',
     // Waiting for Siyuan's English version.
     paragraphs: [],
+  },
+]
+
+// "How I got here" on the Story page, newest first. Facts from Siyuan's resume and notes.
+export const timeline = [
+  {
+    when: 'Fall 2026',
+    where: 'University of Illinois Urbana-Champaign',
+    items: [
+      'Built Pathways for my CS 124 independent project.',
+      'Built ScooterTrace with a team of three in CS 124 Honors.',
+      'Built iSense, a sensory-friendly campus walking route planner, with a team of four at a Tech for Equity hackathon.',
+      'Played Mrs. Jiang with the Sanjinzhi Theater Club.',
+    ],
+  },
+  {
+    when: 'Grades 11–12',
+    where: 'NFLS-BCA, Nanjing',
+    items: [
+      'Ran the student Coffee Station with four friends.',
+      'Surveyed 365 college students for my research on legal awareness and rape myth acceptance.',
+    ],
+  },
+  {
+    when: 'Grades 10–12',
+    where: 'NFLS-BCA, Nanjing',
+    items: [
+      'Student Council: from Grade 10 affairs minister to Prime Minister, representing about 300 students. Set up mutual-aid boxes with free menstrual products.',
+      'Founded the Musical Club and directed The Greatest Showman.',
+    ],
+  },
+  {
+    when: 'Grades 7–12',
+    where: 'NFLS and NFLS-BCA, Nanjing',
+    items: ['Culture & Arts Representative. Directed or helped coordinate 15+ productions.'],
   },
 ]

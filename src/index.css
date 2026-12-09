@@ -448,6 +448,65 @@ img { max-width: 100%; display: block; }
 .skill-group h2 { font-family: var(--font-serif); font-weight: 400; font-size: 1.75rem; margin: 0 0 0.75rem; }
 .skill-evidence { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--muted); }
 
+/* ---------- Figures and timeline ---------- */
+.figures { display: grid; gap: 1.5rem; margin: 1.5rem 0; }
+.figures img { width: 100%; border: 1px solid var(--line); }
+.figures figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted); }
+
+.timeline { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+.timeline > li { position: relative; padding: 0 0 2rem 1.75rem; }
+.timeline > li::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 0.45rem;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.timeline-when { margin: 0; font-family: var(--font-display); font-size: 1.1rem; text-transform: uppercase; letter-spacing: 0.05em; }
+.timeline-where { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.9rem; }
+.timeline ul { margin: 0; padding-left: 1.1rem; }
+.timeline ul li { margin-bottom: 0.35rem; }
+
+/* ---------- Custom cursor (see components/Cursor.jsx) ---------- */
+html.custom-cursor, html.custom-cursor * { cursor: none !important; }
+.cursor-dot, .cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  pointer-events: none;
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  display: none;
+}
+html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block; }
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background: #fff;
+  transition: opacity 0.2s;
+}
+.cursor-dot.hover { opacity: 0; }
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  margin: -18px 0 0 -18px;
+  border: 1.5px solid #fff;
+  transition: width 0.25s ease, height 0.25s ease, margin 0.25s ease, background-color 0.25s, opacity 0.2s;
+}
+.cursor-ring.hover {
+  width: 64px;
+  height: 64px;
+  margin: -32px 0 0 -32px;
+  background: #fff;
+}
+.cursor-ring.down { width: 28px; height: 28px; margin: -14px 0 0 -14px; }
+.cursor-ring.hidden { opacity: 0; }
+
 /* Development-only notes for missing content (see components/Draft.jsx). */
 .draft-note { padding: 0.75rem 1rem; border: 1px dashed var(--accent); color: var(--accent); font-size: 0.85rem; font-family: var(--font-body); }
 
@@ -472,3 +531,4 @@ img { max-width: 100%; display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
 }
+[id] { scroll-margin-top: 5rem; }

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { about, writing } from '../content.js'
+import { about, writing, timeline } from '../content.js'
 import { hasText, isDev, writingReady } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 
@@ -18,6 +18,23 @@ export default function Story() {
         ) : (
           <Draft>About, in content.js → about.paragraphs</Draft>
         )}
+      </section>
+
+      <section className="page-section">
+        <h2>How I got here</h2>
+        <ol className="timeline">
+          {timeline.map((t) => (
+            <li key={t.when + t.where}>
+              <p className="timeline-when">{t.when}</p>
+              <p className="timeline-where">{t.where}</p>
+              <ul>
+                {t.items.map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="page-section">

@@ -1,5 +1,8 @@
 import { moreWork } from '../content.js'
 import { hasText } from '../ready.js'
+import { Figures } from './ProjectPage.jsx'
+
+const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 
 export default function MoreWork() {
   return (
@@ -8,7 +11,7 @@ export default function MoreWork() {
       <h1 className="page-title">Other things I’ve made</h1>
       <ol className="more-list">
         {moreWork.map((w) => (
-          <li key={w.title} className="more-item">
+          <li key={w.title} id={slugify(w.title)} className="more-item">
             <h2>{w.title}</h2>
             <p className="more-team">{w.team}</p>
             <p>{w.summary}</p>
@@ -19,6 +22,7 @@ export default function MoreWork() {
                 ))}
               </ul>
             )}
+            {hasText(w.images) && <Figures images={w.images} />}
             <ul className="tags">
               {w.tags.map((t) => (
                 <li key={t}>{t}</li>

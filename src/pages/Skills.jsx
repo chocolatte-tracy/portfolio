@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { skills } from '../content.js'
 
 export default function Skills() {
@@ -14,7 +15,17 @@ export default function Skills() {
                 <li key={i}>{i}</li>
               ))}
             </ul>
-            {s.evidence && <p className="skill-evidence">Used in: {s.evidence}</p>}
+            {s.usedIn.length > 0 && (
+              <p className="skill-evidence">
+                Used in:{' '}
+                {s.usedIn.map((u, i) => (
+                  <span key={u.to}>
+                    {i > 0 && ', '}
+                    <Link to={u.to}>{u.label}</Link>
+                  </span>
+                ))}
+              </p>
+            )}
           </section>
         ))}
       </div>
