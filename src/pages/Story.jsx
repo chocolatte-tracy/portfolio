@@ -105,8 +105,12 @@ export default function Story() {
             <h3>{group.title}</h3>
             <p className="drawing-note">{group.note}</p>
             <div className={`gallery count-${group.images.length}`}>
-              {group.images.map((img) => (
-                <Photo key={img.src} {...img} />
+              {splitColumns(group.images).map((col, i) => (
+                <div key={i} className="gallery-col">
+                  {col.map((img) => (
+                    <Photo key={img.src} {...img} />
+                  ))}
+                </div>
               ))}
             </div>
           </div>
@@ -114,4 +118,20 @@ export default function Story() {
       </section>
     </div>
   )
+}
+
+// Split images into up to 3 columns, in order (first images in the left column).
+// Fixed columns keep the layout steady while lazy images load, unlike CSS columns.
+function splitColumns(images, max = 3) {
+  const count = Math.min(max, images.length)
+  const base = Math.floor(images.length / count)
+  const extra = images.length % count
+  const cols = []
+  let start = 0
+  for (let i = 0; i < count; i++) {
+    const size = base + (i < extra ? 1 : 0)
+    cols.push(images.slice(start, start + size))
+    start += size
+  }
+  return cols
 }
