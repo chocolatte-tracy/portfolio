@@ -5,11 +5,11 @@ import { SHOW_PHOTO_SLOTS } from '../content.js'
 // - Without one, it shows a framed empty slot with a note saying what goes there,
 //   as long as SHOW_PHOTO_SLOTS in content.js is true. Turn that off before
 //   submitting, and any slot still empty disappears.
-export default function Photo({ src, alt = '', caption, slot, ratio, number, className = '' }) {
+export default function Photo({ src, alt = '', caption, slot, ratio, position, number, className = '' }) {
   if (src) {
     return (
       <figure className={`photo ${className}`}>
-        <img src={src} alt={alt} loading="lazy" style={ratio ? { aspectRatio: ratio } : undefined} />
+        <img src={src} alt={alt} loading="lazy" style={ratio || position ? { aspectRatio: ratio, objectPosition: position } : undefined} />
         {caption && <figcaption>{caption}</figcaption>}
       </figure>
     )

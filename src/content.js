@@ -71,7 +71,7 @@ export const skills = [
 export const selectedWork = [
   {
     slug: 'pathways',
-    hero: { src: '', alt: '', slot: 'Pathways: the four-year plan page' },
+    hero: { src: '/images/pathways-plan.jpg', alt: 'Pathways plan page: a Computer Science + Linguistics plan by semester, with a requirements panel marking each course in progress or planned', caption: 'The plan page: each semester’s courses, with requirements tracked on the right', position: '15% top' },
     title: 'Pathways',
     // DRAFT
     summary:
@@ -95,8 +95,8 @@ export const selectedWork = [
       {
         heading: 'What it does',
         images: [
-          { src: '', alt: '', slot: 'A course page, with GPA history and the syllabus source link' },
-          { src: '', alt: '', slot: 'The weekly schedule builder' },
+          { src: '/images/pathways-home.jpg', alt: 'Pathways landing page: Plan your four years at UIUC', caption: 'The landing page', ratio: '1800 / 924' },
+          { src: '/images/pathways-courses.jpg', alt: 'Pathways course search with filters by subject, level, Gen Ed, and GPA data', caption: 'Course search across 5,904 courses', ratio: '1800 / 924' },
         ],
         list: [
           'Browse about 5,900 courses with descriptions, credit hours, prerequisites, Gen Ed categories, and past GPAs where data exists.',
@@ -110,7 +110,7 @@ export const selectedWork = [
       },
       {
         heading: 'Every fact needs a source',
-        images: [{ src: '', alt: '', slot: 'A “No GPA data” or “can’t fit this course” message' }],
+        images: [{ src: '/images/pathways-no-gpa.jpg', alt: 'Three course rows; the last one shows No GPA data instead of an average', caption: 'When there is no grade data, the course says so', ratio: '1800 / 327' }],
         // DRAFT
         paragraphs: [
           'Each major requirement is checked line by line against the 2026–27 catalog. Each GPA comes from real grade data. When a course has no GPA data, the page says “No GPA data” rather than showing a guess.',
