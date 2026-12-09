@@ -454,18 +454,18 @@ export const timeline = [
     when: 'Fall 2026',
     where: 'University of Illinois Urbana-Champaign',
     items: [
-      'Built Pathways for my CS 124 independent project.',
-      'Built ScooterTrace with a team of three in CS 124 Honors.',
+      { text: 'Built Pathways for my CS 124 independent project.', to: '/work/pathways' },
+      { text: 'Built ScooterTrace with a team of three in CS 124 Honors.', to: '/more#scootertrace' },
       'Built iSense, a sensory-friendly campus walking route planner, with a team of four at a Tech for Equity hackathon.',
-      'Played Mrs. Jiang with the Sanjinzhi Theater Club.',
+      { text: 'Played Mrs. Jiang with the Sanjinzhi Theater Club.', to: '/work/theater#secret-love-in-peach-blossom-land-fall-2026' },
     ],
   },
   {
     when: 'Grades 11–12',
     where: 'NFLS-BCA, Nanjing',
     items: [
-      'Ran the student Coffee Station with four friends.',
-      'Surveyed 365 college students for my research on legal awareness and rape myth acceptance.',
+      { text: 'Ran the student Coffee Station with four friends.', to: '/more#coffee-station' },
+      { text: 'Surveyed 365 college students for my research on legal awareness and rape myth acceptance.', to: '/work/marital-rape-study' },
     ],
   },
   {
@@ -473,14 +473,14 @@ export const timeline = [
     where: 'NFLS-BCA, Nanjing',
     items: [
       'Student Council: from Grade 10 affairs minister to Prime Minister, representing about 300 students. Set up mutual-aid boxes with free menstrual products.',
-      'Founded the Musical Club and directed The Greatest Showman.',
+      { text: 'Founded the Musical Club and directed The Greatest Showman.', to: '/work/theater#the-greatest-showman-my-graduation-show' },
       { text: 'Brought back the school prom with three classmates, rebuilding it from scratch. The four of us raised ¥12,000+ in sponsorship. I designed and ran publicity on our WeChat account, planned the event program, contacted venues, found sponsors, and made the seating chart.', href: 'https://mp.weixin.qq.com/s/TDl8hvUDY2XLCKXuqefjaA', label: 'Recap (WeChat, in Chinese)' },
     ],
   },
   {
     when: 'Grades 7–12',
     where: 'NFLS and NFLS-BCA, Nanjing',
-    items: ['Culture & Arts Representative. Directed or helped coordinate 15+ productions.'],
+    items: [{ text: 'Culture & Arts Representative. Directed or helped coordinate 15+ productions.', to: '/work/theater' }],
   },
 ]
 

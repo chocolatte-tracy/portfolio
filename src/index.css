@@ -606,3 +606,5 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 .writing-more-item { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
 .writing-more-item h4 { margin: 0.2rem 0 0.6rem; font-family: var(--font-serif); font-weight: 400; font-size: 1.35rem; }
 .writing-more-item p { margin: 0 0 0.6rem; }
+.timeline-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.25em; }
+.timeline-link:hover { color: var(--accent); text-decoration-color: currentColor; }

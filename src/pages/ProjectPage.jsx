@@ -63,7 +63,7 @@ export default function ProjectPage() {
           return <Draft key={s.heading}>section “{s.heading}”</Draft>
         }
         return (
-          <section key={s.heading} className="page-section">
+          <section key={s.heading} id={s.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')} className="page-section">
             <h2>{s.heading}</h2>
             {s.paragraphs?.map((p, i) => (
               <p key={i}>{p}</p>

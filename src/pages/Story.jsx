@@ -46,7 +46,9 @@ export default function Story() {
               <ul>
                 {t.items.map((item, i) => (
                   <li key={i}>
-                    {typeof item === 'string' ? item : (
+                    {typeof item === 'string' ? item : item.to ? (
+                      <Link className="timeline-link" to={item.to}>{item.text} →</Link>
+                    ) : (
                       <>
                         {item.text}{' '}
                         <a href={item.href} target="_blank" rel="noreferrer">{item.label} ↗</a>
