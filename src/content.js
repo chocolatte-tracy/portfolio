@@ -74,7 +74,7 @@ export const skills = [
   },
   {
     group: 'Languages',
-    items: ['Mandarin (native)', 'English (fluent)', 'Backstage translation'],
+    items: ['Mandarin (native)', 'English (fluent)', 'French (beginner)', 'Backstage translation'],
     usedIn: [{ label: 'Translation volunteer', to: '/work/theater#translation-volunteer-backstage' }],
   },
 ]
