@@ -246,10 +246,10 @@ export const selectedWork = [
       {
         heading: 'More from the stage',
         images: [
-          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga · Aug 2024', ratio: '3 / 2' },
-          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games · Christmas show, Dec 2024', ratio: '3 / 2' },
+          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga, as Circe · Aug 2024', ratio: '3 / 2' },
+          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games, as Hera · Christmas show, Dec 2024', ratio: '3 / 2' },
           { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
-          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland, as J. M. Barrie · Jan 2026', ratio: '3 / 2' },
           { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
           { src: '/images/worth-it.jpg', alt: 'Siyuan seated alone at a wooden desk on stage', caption: 'SUFFS, “Worth It” · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
@@ -426,7 +426,7 @@ export const timeline = [
     items: [
       'Student Council: from Grade 10 affairs minister to Prime Minister, representing about 300 students. Set up mutual-aid boxes with free menstrual products.',
       'Founded the Musical Club and directed The Greatest Showman.',
-      { text: 'Planned the school prom with a small team.', href: 'https://mp.weixin.qq.com/s/TDl8hvUDY2XLCKXuqefjaA', label: 'Recap (WeChat, in Chinese)' },
+      { text: 'Brought back the school prom with three classmates, rebuilding it from scratch. The four of us raised ¥12,000+ in sponsorship. I designed and ran publicity on our WeChat account, planned the event program, contacted venues, found sponsors, and made the seating chart.', href: 'https://mp.weixin.qq.com/s/TDl8hvUDY2XLCKXuqefjaA', label: 'Recap (WeChat, in Chinese)' },
     ],
   },
   {
