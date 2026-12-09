@@ -515,6 +515,19 @@ export const writingMore = [
     linkLabel: 'Read the English field note',
   },
   {
+    kind: 'Reading notes · in Chinese',
+    title: '《暗恋桃花源》：天堂，还是监狱？',
+    lang: 'zh',
+    text: [
+      '桃花源作为一个没有过去和现在，没有时间概念的地方究竟是天堂，还是监狱？',
+      '桃花源剧组给的答案是，老陶依然在尝试寻回属于自己的关系（春花），即便这不美好，但是在桃花源里的世界不是他的；',
+      '而暗恋的问题就在，第一幕的时候云和江的对话就有“一切好像都停止了”。后来的江滨柳尝试把时间停止，40余年一遍又一遍重温那个记忆中的场景，或许对于江滨柳而说，他认为桃花源是美好的事情，因为他可以进入那样的空间去重温记忆。甚至于，不至于错过她。但是现实不会停止，现实世界会将沉浸于过去的人的回忆打断，会把在理想世界里遨游的人的泡泡戳破。这是两个剧组的交汇点，也是这个剧本的结构之一。',
+      '老陶进入桃花源是因为现实世界太痛苦，所以他进入了一个被重新组织过后，理想的世界，我觉得这是老陶对于过去的想象。所以这里出现了一个矛盾所在：当他进入桃花源，他想象中的春花不存在，他回到现实时，他想要的春花也不存在。所以他哪里都回不去。桃花源记里的桃花源是一个真正的理想世界，但是老淘发现，这个所谓的理想世界也是容不下他的，就像春花点出的那句“监狱啊”，这所谓的桃花源我觉得更像一种记忆的牢笼，没有时间概念，好像停滞不动了，就像去台湾的那些人里的大陆。这就和江滨柳联系在了一起。他不断把现实停止。或者说，他的精神世界一直停滞在上海，他一遍遍回想记忆中的场景，一遍遍回想记忆中的云之凡和记忆中的大陆。他对云之凡的情感不只是爱情，更多是一种对过去的怀念，对故土的眷恋，他把这些寄托在了云之凡这个人的身上，所以才会想念她想念40年。而他们二人的相见，是为了点出他们错过的不只是彼此，而是一个已经无法恢复的时代，时间，和人生。他们是被时代浪潮裹挟的，悲剧人物。他们在江滨柳病重时相遇，记忆中的人重新成为了现实中的人，这个时候“暗恋”就结束了，而如果没有这场重逢，江滨柳的“桃花源”就永远不会被戳破，那个有云之凡的1948年的上海就不会被现实闯入。桃花源里的人不断想逃进一个理想世界，而暗恋里的江滨柳已经逃进去了，而两者相同的点就是都被现实世界打开了门，时间是无法回溯的。',
+    ],
+    to: '/work/theater#secret-love-in-peach-blossom-land-fall-2026',
+    linkLabel: 'See the production',
+  },
+  {
     kind: 'Director’s notes',
     title: 'Lighting “The Challenge”',
     text: [
@@ -564,6 +577,7 @@ export const drawing = [
     images: [
       { src: '/images/bronze-jia.jpg', alt: 'Pencil drawing of a jia, a three-legged bronze wine vessel', caption: 'Jia 斝' },
       { src: '/images/bronze-he.jpg', alt: 'Pencil drawing of a he, a bronze wine vessel with a spout and taotie pattern, on an envelope', caption: 'He 盉' },
+      { src: '/images/bronze-yi.jpg', alt: 'Pencil drawing of a yi, a bronze pouring vessel with a long spout, a looped handle, and four patterned legs', caption: 'Yi 匜' },
       { src: '/images/bronze-gu.jpg', alt: 'Pencil drawing of a tall bronze gu vessel on a postcard', caption: 'Gu 觚' },
       { src: '/images/bronze-vase.jpg', alt: 'Pencil drawing of a bronze vessel on a postcard' },
       { src: '/images/bronze-bird.jpg', alt: 'Pencil drawing of a bird-shaped bronze vessel on a postcard' },
