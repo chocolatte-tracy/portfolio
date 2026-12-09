@@ -245,19 +245,34 @@ export const selectedWork = [
       },
       {
         heading: 'More from the stage',
-        // Siyuan: tell Claude when these were and what you did in each, and a line can go here.
         images: [
-          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland', ratio: '3 / 2' },
-          { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland', ratio: '3 / 2' },
-          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga', ratio: '3 / 2' },
-          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games', ratio: '3 / 2' },
+          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga · Aug 2024', ratio: '3 / 2' },
+          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games · Christmas show, Dec 2024', ratio: '3 / 2' },
+          { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
+          { src: '/images/worth-it.jpg', alt: 'Siyuan seated alone at a wooden desk on stage', caption: 'SUFFS, “Worth It” · May 2026', ratio: '3 / 2' },
+          { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
+          { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
+          { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
+        ],
+      },
+      {
+        heading: 'Translation volunteer, backstage',
+        paragraphs: [
+          'I volunteered as a translator for productions of Notre-Dame de Paris and Riverdance, and watched both curtain calls from the wings.',
+        ],
+        images: [
+          { src: '/images/notre-dame-backstage.jpg', alt: 'The cast of Notre-Dame de Paris at curtain call, seen from the wings', caption: 'Notre-Dame de Paris · Oct 19–20, 2024', ratio: '1 / 1' },
+          { src: '/images/riverdance-backstage.jpg', alt: 'Riverdance dancers at curtain call, seen through the wings past a stage light', caption: 'Riverdance · Jan 17, 2026', ratio: '1 / 1' },
         ],
       },
       {
         heading: 'Earlier work',
         images: [
           { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
-          { src: '', alt: '', slot: 'The Greatest Showman, full cast', ratio: '3 / 2' },
+          { src: '/images/greatest-showman-cast.jpg', alt: 'The whole Greatest Showman cast and crew posing together', caption: 'The Greatest Showman, everyone', ratio: '3 / 2' },
+          { src: '/images/greatest-showman-curtain-call.jpg', alt: 'Siyuan clapping with the cast at the Greatest Showman curtain call', caption: 'The Greatest Showman, curtain call', ratio: '3 / 2' },
         ],
         list: [
           'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',
@@ -443,9 +458,12 @@ export const questions = [
 
 // A row of photos at the top of the Story page.
 export const storyPhotos = [
+  { src: '/images/graduation-speech.jpg', alt: 'Siyuan in a graduation gown giving a speech at a podium', caption: 'Graduation speech, Nanjing Foreign Language School', ratio: '3 / 4' },
   { src: '/images/student-council-speech.jpg', alt: 'Siyuan speaking on stage with a microphone', caption: 'Student council election speech', ratio: '3 / 4' },
+  { src: '/images/hosting.jpg', alt: 'Siyuan in a black blazer holding a microphone and cue cards in front of a blue curtain', caption: 'Hosting the arts festival', ratio: '3 / 4' },
+  { src: '/images/mulan-huakai-door.jpg', alt: 'Siyuan smiling at the door of Mulan Huakai', caption: 'At the door of Mulan Huakai', ratio: '3 / 4' },
+  { src: '/images/nougat.jpg', alt: 'Pieces of freshly cut nougat on a wooden board, with wrapped candies nearby', caption: 'Making nougat together', ratio: '3 / 4' },
   { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 4' },
-  { src: '/images/hosting.jpg', alt: 'Siyuan in a black blazer holding a microphone and cue cards in front of a blue curtain', caption: 'Hosting', ratio: '3 / 4' },
 ]
 
 // "Drawing & design" on the Story page.
