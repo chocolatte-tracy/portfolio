@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { about, writing, timeline, questions, storyPhotos, drawing } from '../content.js'
+import { about, writing, writingMore, timeline, questions, storyPhotos, drawing } from '../content.js'
 import Figures from '../components/Figures.jsx'
 import Photo from '../components/Photo.jsx'
 import { hasText, isDev, writingReady } from '../ready.js'
@@ -73,6 +73,22 @@ export default function Story() {
             </li>
           ))}
         </ul>
+
+        {writingMore.length > 0 ? (
+          <div id="writing-more" className="writing-more">
+            <h3>More</h3>
+            {writingMore.map((m) => (
+              <article key={m.title} className="writing-more-item" lang={m.lang}>
+                <p className="writing-kind">{[m.kind, m.date].filter(Boolean).join(' · ')}</p>
+                <h4>{m.title}</h4>
+                {(m.text || []).map((t, i) => <p key={i}>{t}</p>)}
+                {m.href && <a href={m.href} target="_blank" rel="noreferrer">Read more ↗</a>}
+              </article>
+            ))}
+          </div>
+        ) : (
+          <Draft>Writing → More: add short pieces in content.js → writingMore</Draft>
+        )}
       </section>
 
       <section id="drawing" className="page-section wide">

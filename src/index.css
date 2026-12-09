@@ -601,3 +601,8 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 .figures.count-4 { grid-template-columns: 1fr 1fr; }
 .figures.count-5, .figures.count-7, .figures.count-8, .figures.count-10 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 720px) { .figures.count-5, .figures.count-7, .figures.count-8, .figures.count-10 { grid-template-columns: 1fr 1fr; } }
+.writing-more { margin-top: 3rem; }
+.writing-more h3 { font-family: var(--font-display); font-size: 0.9rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin: 0 0 1rem; }
+.writing-more-item { padding: 1.25rem 0; border-bottom: 1px solid var(--line); }
+.writing-more-item h4 { margin: 0.2rem 0 0.6rem; font-family: var(--font-serif); font-weight: 400; font-size: 1.35rem; }
+.writing-more-item p { margin: 0 0 0.6rem; }

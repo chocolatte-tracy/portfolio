@@ -484,6 +484,11 @@ export const timeline = [
   },
 ]
 
+// "More" under Writing on the Story page: short pieces that don't need their own page.
+// Each item: { kind: 'Poem', title: '...', date: '2025', text: ['paragraph', ...], href: 'optional link', lang: 'zh' (optional) }
+// Only add pieces Siyuan has chosen to publish. Empty list = section hidden on the live site.
+export const writingMore = []
+
 // "Questions I keep returning to" on the Story page.
 // Each one is quoted exactly from Siyuan's own writing, with a link to where it comes from.
 export const questions = [

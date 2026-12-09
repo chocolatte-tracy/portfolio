@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { selectedWork, writing } from '../content.js'
+import { selectedWork, writing, writingMore } from '../content.js'
 import { isDev, writingReady } from '../ready.js'
 
 // The menu is built from content.js, so a new project or essay shows up here
@@ -16,7 +16,8 @@ function buildItems() {
       label: 'Writing',
       children: writing
         .filter((w) => isDev || writingReady(w))
-        .map((w) => ({ label: w.title.split(':')[0], to: `/writing/${w.slug}` })),
+        .map((w) => ({ label: w.title.split(':')[0], to: `/writing/${w.slug}` }))
+        .concat(writingMore.length > 0 ? [{ label: 'More', to: '/story#writing-more' }] : []),
     },
     { label: 'Drawing', to: '/story#drawing' },
     { label: 'Skills', to: '/skills' },
