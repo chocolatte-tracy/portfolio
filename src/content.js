@@ -273,6 +273,7 @@ export const selectedWork = [
           { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
           { src: '/images/greatest-showman-cast.jpg', alt: 'The whole Greatest Showman cast and crew posing together', caption: 'The Greatest Showman, everyone', ratio: '3 / 2' },
           { src: '/images/greatest-showman-curtain-call.jpg', alt: 'Siyuan clapping with the cast at the Greatest Showman curtain call', caption: 'The Greatest Showman, curtain call', ratio: '3 / 2' },
+          { src: '/images/odysseus-backstage.jpg', alt: 'Siyuan backstage in a white draped costume, making a peace sign', caption: 'Backstage, as Odysseus', ratio: '3 / 2' },
         ],
         list: [
           'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',

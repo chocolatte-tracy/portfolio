@@ -598,3 +598,4 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 @media (max-width: 720px) { .figures.count-6 { grid-template-columns: 1fr 1fr; } }
 .figures.count-9 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 720px) { .figures.count-9 { grid-template-columns: 1fr 1fr; } }
+.figures.count-4 { grid-template-columns: 1fr 1fr; }
