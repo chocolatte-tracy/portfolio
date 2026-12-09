@@ -487,7 +487,43 @@ export const timeline = [
 // "More" under Writing on the Story page: short pieces that don't need their own page.
 // Each item: { kind: 'Poem', title: '...', date: '2025', text: ['paragraph', ...], href: 'optional link', lang: 'zh' (optional) }
 // Only add pieces Siyuan has chosen to publish. Empty list = section hidden on the live site.
-export const writingMore = []
+export const writingMore = [
+  {
+    kind: 'Short essay · in Chinese',
+    title: '幸福的秘诀是爱本身',
+    lang: 'zh',
+    text: [
+      '常常被这个世界对我的温柔震撼到。何德何能遇到这么好的你、这么好的老师教授同学学长学弟学妹、这么好的大家。',
+      'cc说的没错。我确实是在无时无刻感到幸福着。',
+      '我幸福的秘诀是爱本身。',
+      '总有人愿意无条件的帮助我🥺怎么能这么好。我时常愧于没有回馈给他们同样分量的爱。这世界对我慷慨而包容，好像世间一切都能在我面前展开，而许诺我更好的明天。我仍在学着去爱别人。我足够爱爱我的这些人吗。',
+    ],
+  },
+  {
+    kind: 'Field note · in Chinese',
+    title: '东沙各庄的木兰花开',
+    lang: 'zh',
+    text: [
+      '坐落于5环到6环到交界处的东沙各庄，与北京城内风格迥异。小县城式样的电线从人家阳台上穿过，裸露的电线上搭着衣服。',
+      '木兰花开的基地就这么着呆在一个转角处的老房子里。放满了绘本的活动房里，塑料桌子椅子还是幼儿园做活动小朋友坐的那种。对着活动房的是一条过道，过道旁一个个房间就是一家家的住所。',
+      '木兰的办公室就是租的其中一间采光不足，窗户小小的房间。和学校宿舍差不多的房间里各种功能要一应俱全，厨房，床，书桌，厕所，被挤在一起构成了东沙客庄租房子住的常态。但是就是这样的老房子成为了流动女工们精神世界里的“娘家”。',
+      '在这里，她们能被看见，能讲出自己的故事，能被人倾听和理解，能展示自己的才华。我们去的第一天，看到木兰文艺队在排练舞蹈，旁边是两位大学生志愿者。当问及她们是怎样“帮助”姐妹们时，我们最初的设想逐渐被改变：她们否认了“教姐妹们跳舞”的说法，说：“在那个氛围里你就跟着跳呗。”大家是在融入这里的社群，这样开展的活动是扎根于基层的，是“共创”的。',
+      '她们在尽可能的缓解问题。基层女性的主体性常常不被看见。尤其是在户籍制度下，孩子无法在父母工作的城市里考试，就只得回老家读书。此时的很多母亲会选择做家庭主妇，来“陪读”。因为传统的家庭中心价值观中，女性是要“顾家”的。而作为家庭主妇的她们，贡献却常常不被看见，被“就应该”三字堆起的高墙阻拦在“做自己”这个选择的外面。于是个人的主体性渐渐丧失，变得完全绕着孩子转的母亲。而通过丰富精神世界，通过讲述她们自己的故事，她们从而能够重构自我，成为她们自己。',
+      '于是我在想，我为什么要学社会学？我要学怎样的社会学？很久以前我就知道社会学必须要实地的研究，真切的体会。但是从未有像这次经历一样深刻的让我意识到脚踏实地的重要性。研究流动女工都需要扎根于土壤，融入进这个社群。一个从未真正融入的人仅凭几篇论文，几页书籍，是很难贴近现实中的她们遇到的问题的，也就学不到真正的东西，写不出好的文章。可能我就是因为这个原因喜欢上的社会学。',
+    ],
+    to: '/writing/field-note',
+    linkLabel: 'Read the English field note',
+  },
+  {
+    kind: 'Director’s notes',
+    title: 'Lighting “The Challenge”',
+    text: [
+      'For “The Challenge” from EPIC: The Musical, the cue sheet set every light and stage move against the lyrics. A white spotlight follows Penelope from beginning to end. Blue lights flash for the storm; red lights pulse as the suitors enter, with one red flash on each marked word. At the end the red goes out, the stairs are pushed on, and the spotlight follows Penelope alone as she climbs.',
+    ],
+    to: '/work/theater#penelope-in-the-challenge',
+    linkLabel: 'See the staging and the photo',
+  },
+]
 
 // "Questions I keep returning to" on the Story page.
 // Each one is quoted exactly from Siyuan's own writing, with a link to where it comes from.

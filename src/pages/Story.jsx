@@ -84,7 +84,8 @@ export default function Story() {
                 <p className="writing-kind">{[m.kind, m.date].filter(Boolean).join(' · ')}</p>
                 <h4>{m.title}</h4>
                 {(m.text || []).map((t, i) => <p key={i}>{t}</p>)}
-                {m.href && <a href={m.href} target="_blank" rel="noreferrer">Read more ↗</a>}
+                {m.to && <Link className="timeline-link" to={m.to}>{m.linkLabel || 'Read more'} →</Link>}
+                {m.href && <a href={m.href} target="_blank" rel="noreferrer">{m.linkLabel || 'Read more'} ↗</a>}
               </article>
             ))}
           </div>

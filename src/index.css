@@ -608,3 +608,5 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 .writing-more-item p { margin: 0 0 0.6rem; }
 .timeline-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.25em; }
 .timeline-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+.writing-more-item[lang="zh"] p { line-height: 1.9; font-family: var(--font-body), "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+.writing-more-item[lang="zh"] h4 { font-family: "Songti SC", "Noto Serif SC", var(--font-serif); }
