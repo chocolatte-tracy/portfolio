@@ -1,0 +1,304 @@
+// All of the site's words live in this one file.
+// To change what the site says, edit here; the components only lay it out.
+//
+// Rules for this file (from Siyuan):
+// - No invented links, results, roles, or features.
+// - Say who built what (solo, team of N, with AI tools).
+// - Keep "live", "not merged yet", and "planned" separate.
+//
+// An empty string or empty list means "not written yet". In the live site
+// that piece is simply left out, so no placeholder text ever ships.
+// Lines marked DRAFT were written by Claude from Siyuan's materials and
+// are waiting for her to rewrite them in her own words.
+
+export const person = {
+  name: 'Siyuan Wang',
+  role: 'Freshman at UIUC',
+  email: 'siyuan34@illinois.edu',
+  github: 'https://github.com/chocolatte-tracy',
+  // Extra links for the footer, e.g. { label: 'LinkedIn', href: 'https://...' }
+  links: [],
+}
+
+export const about = {
+  // Siyuan writes this: at least three sentences, in her own voice.
+  paragraphs: [],
+  // Put a photo in /public and give its path here, e.g. '/me.jpg'
+  photo: '',
+  photoAlt: '',
+  honors: [
+    'Ethics Olympiad, National Bronze Medal',
+    'NFLS Top Ten Character Award',
+    'NFLS-BCA Outstanding Student Leader',
+  ],
+}
+
+export const skills = [
+  {
+    group: 'Building tools',
+    items: ['React', 'TypeScript', 'Vite', 'Vitest', 'Firebase', 'Leaflet', 'three.js', 'GSAP', 'Building with AI coding tools'],
+    evidence: 'Pathways, ScooterTrace',
+  },
+  {
+    group: 'Research',
+    items: ['Survey design', 'Adapting attitude scales', 'Scenario-based questions', 'SPSS', 'Literature review'],
+    evidence: 'Marital rape survey study',
+  },
+  {
+    group: 'Making things with people',
+    items: ['Directing', 'Rehearsal workshops', 'Producing shows', 'Event planning', 'Running a student café'],
+    evidence: 'Theater, Coffee Station',
+  },
+  {
+    group: 'Languages',
+    items: ['Mandarin (native)', 'English (fluent)'],
+    evidence: '',
+  },
+]
+
+// The three big cards on the home page. Each one has its own page at /work/<slug>.
+export const selectedWork = [
+  {
+    slug: 'pathways',
+    title: 'Pathways',
+    // DRAFT
+    summary:
+      'A UIUC course-planning site that turns catalog requirements, grade data, and real section times into a four-year plan and a weekly schedule, and shows where each requirement comes from.',
+    tags: ['React', 'TypeScript', 'Vite', 'Vitest', 'Firebase'],
+    meta: [
+      ['Role', 'Solo project, built with Claude Code'],
+      ['For', 'CS 124 independent project'],
+      ['Year', '2026'],
+    ],
+    links: [{ label: 'Open Pathways', href: 'https://pathways-cs124.web.app' }],
+    sections: [
+      {
+        heading: 'Where it started',
+        // DRAFT
+        paragraphs: [
+          'I came to UIUC in Gender & Women’s Studies, hoping to move into Statistics & CS, with philosophy and sociology pulling at me too. Planning four years meant checking course pages, prerequisites, major requirements, past GPAs, syllabi, and section times over and over, across a dozen websites.',
+          'My first version was a ChatGPT prototype. It did a lot, but most of its data had never been checked. So I started again from data I could verify.',
+        ],
+      },
+      {
+        heading: 'What it does',
+        list: [
+          'Browse about 5,900 courses with descriptions, credit hours, prerequisites, Gen Ed categories, and past GPAs where data exists.',
+          'Exam and grading breakdowns for some courses, taken from public syllabi with a link to the source. Topic tags that were inferred automatically are labeled as inferred.',
+          'Build a four-year plan from your major, minor, interests, start term, and credit limits, then check it against prerequisites and degree requirements.',
+          'Move, swap, and compare plans; save several; print one to bring to an advisor.',
+          'Read a degree audit PDF inside the browser. The file is never uploaded.',
+          'Generate conflict-free weekly schedules from real section times and copy the courses and CRNs for registration.',
+          'Say so plainly when something can’t be found or can’t fit, instead of making up data or piling courses into the last semester.',
+        ],
+      },
+      {
+        heading: 'Every fact needs a source',
+        // DRAFT
+        paragraphs: [
+          'Each major requirement is checked line by line against the 2026–27 catalog. Each GPA comes from real grade data. When a course has no GPA data, the page says “No GPA data” rather than showing a guess.',
+          'Friends who tried it caught things I had missed. A chemistry major pointed out that the Chemistry BS alone does not guarantee ACS certification without a biochemistry course, so the app now says so. A classmate’s screenshot exposed a bug in the break-time rule for schedules, which is fixed.',
+        ],
+      },
+      {
+        heading: 'Status',
+        list: [
+          'Live: course browser, four-year planner, requirement checks, weekly schedules, degree audit import, saved plans.',
+          '104 majors and 52 minors checked by hand so far. Covering every major and minor is still in progress.',
+          'Planned: fill remaining graduation hours in one click, more track choices, sharing schedules with friends.',
+          '859 automated tests.',
+        ],
+      },
+      {
+        heading: 'How it was built',
+        // DRAFT
+        paragraphs: [
+          'I built Pathways with Claude Code. I set the product direction, decided what counted as done and which data was reliable enough to ship, and tested each feature myself before it went live. Claude Code wrote much of the code and explained it as we went.',
+        ],
+      },
+    ],
+  },
+  {
+    slug: 'marital-rape-study',
+    title: 'Legal Awareness and Rape Myth Acceptance in Marital Rape',
+    shortTitle: 'Legal Awareness Study',
+    // DRAFT
+    summary:
+      'A survey of 365 college students in Nanjing on how they understood the law around marital rape, and how that related to rape myth acceptance.',
+    tags: ['Survey research', 'SPSS', 'Scale adaptation'],
+    contentNote: 'This page discusses sexual violence.',
+    meta: [
+      ['Role', 'Independent research'],
+      ['When', 'High school'],
+      ['Sample', '365 college students, Nanjing'],
+    ],
+    links: [],
+    bigNumber: { value: 'r = −0.138', caption: 'p = .008 · weak, negative, statistically significant' },
+    sections: [
+      {
+        heading: 'The question',
+        // DRAFT
+        paragraphs: [
+          'Chinese criminal law does not say clearly whether forced sex within marriage counts as rape. I wanted to know how college students understood the law in that gap, and whether knowing more about it went along with rejecting rape myths.',
+        ],
+      },
+      {
+        heading: 'Method',
+        list: [
+          'Informed consent, then demographic questions.',
+          'Rape myth acceptance: selected items from the Chinese Rape Myth Acceptance Scale (CRMA).',
+          'Legal awareness: scenario-based questions I wrote, drawing on the Public Understanding of Law Survey, scored from fully correct (+2) to fully incorrect (−2).',
+          'Systematic random intercept sampling across universities in Nanjing; 365 valid responses.',
+          'Analysis in SPSS: Pearson correlation, t-tests, and one-way ANOVA.',
+        ],
+      },
+      {
+        heading: 'What I found',
+        // DRAFT
+        paragraphs: [
+          'Legal awareness and rape myth acceptance were weakly and negatively correlated (r = −0.138, p = .008). The relationship is statistically significant but small, and a cross-sectional survey can’t show which way it runs.',
+        ],
+      },
+      {
+        heading: 'Limits',
+        list: [
+          'Cross-sectional design: no causal claims.',
+          'College students only, so the results don’t stand for all young people in China.',
+          'Self-reported answers may lean toward what seems socially acceptable.',
+          'The effect is small, so other factors not measured here likely matter more.',
+        ],
+      },
+      {
+        heading: 'What it left me with',
+        // Siyuan writes this reflection.
+        paragraphs: [],
+      },
+    ],
+  },
+  {
+    slug: 'theater',
+    title: 'Making Theater Together',
+    // DRAFT
+    summary: 'Directing, acting, and organizing shows, where the final staging comes out of the whole team’s reading of the play.',
+    tags: ['Directing', 'Acting', 'Producing'],
+    meta: [
+      ['Now', 'Sanjinzhi Theater Club, UIUC'],
+      ['Before', 'Founder of the NFLS-BCA Musical Club'],
+    ],
+    links: [],
+    sections: [
+      {
+        heading: 'Secret Love in Peach Blossom Land, Fall 2026',
+        // DRAFT
+        paragraphs: [
+          'With the Sanjinzhi Theater Club at UIUC, we performed excerpts from Secret Love in Peach Blossom Land. I played Mrs. Jiang.',
+        ],
+      },
+      {
+        heading: 'Penelope, in “The Challenge”',
+        // DRAFT, condensed from Siyuan's own essay
+        paragraphs: [
+          'In my high school musical club, I directed “The Challenge” from EPIC: The Musical. At first I pictured Penelope seated on a high platform, looking down at the suitors to show her authority.',
+          'The actress playing Penelope pointed out that, despite being queen, she had no power to drive them away. We kept the platform, but had Penelope confront the suitors before slowly climbing the steps. Our lighting designer proposed a spotlight on her against the red-lit suitors.',
+          'This was not the Penelope I had first imagined. The actress’s reading reshaped the staging, and the lighting designer’s idea gave it a picture.',
+        ],
+      },
+      {
+        heading: 'Earlier work',
+        list: [
+          'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',
+          'Organized a seminar with the Mythology Club on women in The Odyssey, The Penelopiad, and EPIC: The Musical.',
+          'Directed or helped coordinate 15+ productions over six years.',
+        ],
+      },
+    ],
+  },
+]
+
+// The /more page.
+export const moreWork = [
+  {
+    title: 'ScooterTrace',
+    // DRAFT
+    summary:
+      'A campus app for reporting and recovering stolen scooters. I built the sighting report flow, the Explore Map, the visual redesign, and the points system.',
+    team: 'Team of 3 · CS 124 Honors · built with Claude Code',
+    tags: ['React', 'Leaflet', 'three.js', 'GSAP', 'FastAPI'],
+    details: [
+      'Five-step sighting report: photos, place and time, scooter details, review, done. Includes a draggable map pin, saved drafts, duplicate warnings, and a safety reminder.',
+      'Explore Map with filters, where the reporter’s identity is never sent to the owner.',
+      'Match alerts and a scoring rule, tuned with a simulation of 60 stolen scooters and 494 reports. False alerts fell from 15 to 7, but at the default strict threshold it found only 9 of 94 true matches. This feature is in a pull request that has not been merged yet.',
+    ],
+    links: [{ label: 'Code', href: 'https://github.com/Sriramnat100/cs124hprojectfa26' }],
+  },
+  {
+    title: 'Illini Day',
+    // DRAFT
+    summary:
+      'A planner I built for my own first semester: courses, assignments, events, and walking time in one calendar, so I can see how much time I actually have.',
+    team: 'Solo · built with AI tools',
+    tags: ['JavaScript', 'Browser extension', 'Google Maps'],
+    details: [
+      'Spotting a clash between the CodeAda hackathon and my Statistics discussion a week and a half early let me switch sections with my TA’s help.',
+    ],
+    links: [
+      { label: 'Open Illini Day', href: 'https://illini-day-planner.xdfvvb7ymf.chatgpt.site/' },
+      { label: 'Code', href: 'https://github.com/chocolatte-tracy/Illini-day' },
+    ],
+  },
+  {
+    title: 'Coffee Station',
+    // DRAFT
+    summary:
+      'A student-run coffee station at my high school that I ran with four friends. During exam season we swapped coffee for self-serve bread and cookies, and later added a microwave so students could heat their own drinks and lunches.',
+    team: 'Team of 5 · high school',
+    tags: ['Operations', 'Listening to customers'],
+    details: [],
+    links: [],
+  },
+]
+
+// Writing pieces, each with its own page at /writing/<slug>.
+export const writing = [
+  {
+    slug: 'mo-yanqing',
+    title: 'Mo Yanqing',
+    kind: 'Creative writing',
+    intro: 'An original character I created: a woman raised as a son who becomes a court official in a fictional dynasty.',
+    // Siyuan's own text, verbatim.
+    paragraphs: [
+      'I have always loved stories about women disguised as men.',
+      'Imagine a courteous, composed scholar-official in ancient China, dressed in official robes and debating affairs of state. Her colleagues respect her learning and praise her as a true junzi, a Confucian gentleman, never suspecting that “Official Mo” is a woman. As a reader, I find something delightful in knowing what the other characters do not. I especially love how her female identity and junzi elegance coexist so naturally.',
+      'Out of this love, I created Mo Yanqing.',
+      'Born in a fictional dynasty, she lost her twin brother at five. To preserve the family’s inheritance, her father changed her entry in the family register from “eldest daughter” to “second son.” She grew up as the Mo family’s young master, received a scholar’s education, placed first in the imperial examination at nineteen, and became a court official.',
+      'At first, I simply enjoyed imagining her story: how she would handle court debates and friendships, and how her secret might come out. But as her life grew fuller, one common ending began to trouble me.',
+      'Why do so many such stories have the heroine simply “return” to womanhood once she is unmasked?',
+      'Yanqing has lived under a male social identity since she was five. Her knowledge, temperament, ambitions, and relationships all took shape within that life. She is no time traveler with modern ideas about gender, nor does she have a female identity waiting to be reclaimed. If she were exposed, what would her past twenty years mean?',
+      'To keep her choices true to her upbringing, I began asking how identity forms. Does she need a clear definition of her gender? Or does she care more about why society lets gender alone decide a person’s education, career, and status?',
+      'Gradually, I realized the dramatic irony I loved came from society’s differing interpretations of gender. Officials at court can sincerely admire Yanqing’s talent while believing women unfit for office. Their praise is genuine, yet her secret exposes the contradiction in their assumptions.',
+      'Writing Yanqing became more than enjoying a favorite trope. Drawing on sociology and gender theory, I began to examine how institutions, education, and social expectations shape a person. I also grew more cautious of any view that explains an entire life through a single label.',
+      'Yet Yanqing is more than a question.',
+      'She handles government affairs, discusses poetry with friends, and struggles in relationships because of her pride and restraint. She may think about gender, or go a whole day without it crossing her mind. I want her to have a full life, with her secret as only one part.',
+      'I still enjoy the knowing smiles these stories bring. But creating Yanqing has taught me that understanding a person means attending to her upbringing, her relationships, and the parts of her that existing concepts may not fully describe.',
+      'I created Mo Yanqing, but I am in no hurry to explain her whole life. There are many more stories to write and questions to explore.',
+    ],
+  },
+  {
+    slug: 'field-note',
+    title: 'Field Note: Mulan Huakai',
+    kind: 'Field note',
+    intro: 'From a visit to a community organization for migrant women workers in Dongshagezhuang, Beijing.',
+    // Siyuan's own text, verbatim. She may expand it from her Chinese notes.
+    paragraphs: [
+      'On my first visit to Mulan Huakai (木兰花开), a community organization for migrant women workers in Beijing, I watched the Mulan Arts troupe rehearse a dance with two college volunteers. Curious, we asked the volunteers how they taught the women to dance. They smiled and corrected us: in that atmosphere, you simply follow along and dance. Rather than instructors, they had become part of the group, dancing and creating with the women.',
+    ],
+  },
+  {
+    slug: 'reading-notes',
+    title: 'Reading Notes: Secret Love in Peach Blossom Land',
+    kind: 'Reading notes',
+    intro: 'On Old Tao’s Peach Blossom Land and Jiang Binliu’s Shanghai of 1948.',
+    // Waiting for Siyuan's English version.
+    paragraphs: [],
+  },
+]
