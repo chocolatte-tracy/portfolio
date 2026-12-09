@@ -336,7 +336,7 @@ export const selectedWork = [
         heading: 'Earlier work',
         images: [
           { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
-          { src: '/images/club-fair.jpg', alt: 'Siyuan and classmates talking with a teacher at a club fair table', caption: 'Club fair', ratio: '3 / 2' },
+          { src: '/images/club-fair.jpg', alt: 'Siyuan and classmates talking with a teacher at the Musical Club table at a club fair', caption: 'Musical Club at the club fair', ratio: '3 / 2' },
         ],
         list: [
           'Founded the NFLS-BCA Musical Club.',
