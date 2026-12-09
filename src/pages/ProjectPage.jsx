@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { selectedWork } from '../content.js'
+import { selectedWork, workPages } from '../content.js'
 import { hasText } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 import Figures from '../components/Figures.jsx'
@@ -10,16 +10,18 @@ import NotFound from './NotFound.jsx'
 export default function ProjectPage() {
   const { slug } = useParams()
   const index = selectedWork.findIndex((p) => p.slug === slug)
-  if (index === -1) return <NotFound />
+  const extra = workPages.find((p) => p.slug === slug)
+  if (index === -1 && !extra) return <NotFound />
 
-  const project = selectedWork[index]
-  const next = selectedWork[(index + 1) % selectedWork.length]
+  // A More Work page links back to the list instead of to the next Selected Work.
+  const project = extra ?? selectedWork[index]
+  const next = extra ? null : selectedWork[(index + 1) % selectedWork.length]
 
   return (
     <article className="page project">
       {project.contentNote && <p className="content-note">{project.contentNote}</p>}
 
-      <p className="page-kicker">{String(index + 1).padStart(2, '0')} · Selected Work</p>
+      <p className="page-kicker">{extra ? 'More Work' : `${String(index + 1).padStart(2, '0')} · Selected Work`}</p>
       <h1 className="page-title">{project.title}</h1>
       <p className="page-summary">{project.summary}</p>
 
@@ -80,10 +82,17 @@ export default function ProjectPage() {
         )
       })}
 
-      <Link to={`/work/${next.slug}`} className="next-link">
-        <span>Next</span>
-        {next.shortTitle ?? next.title} →
-      </Link>
+      {next ? (
+        <Link to={`/work/${next.slug}`} className="next-link">
+          <span>Next</span>
+          {next.shortTitle ?? next.title} →
+        </Link>
+      ) : (
+        <Link to={`/more#${project.slug}`} className="next-link">
+          <span>Back to</span>
+          More Work →
+        </Link>
+      )}
     </article>
   )
 }

@@ -82,7 +82,11 @@ export const selectedWork = [
       ['For', 'CS 124 independent project'],
       ['Year', '2026'],
     ],
-    links: [{ label: 'Open Pathways', href: 'https://pathways-cs124.web.app' }],
+    links: [
+      { label: 'Open Pathways', href: 'https://pathways-cs124.web.app' },
+      // The repo is in the course's GitHub organization and may be private to course staff.
+      { label: 'Code (course GitHub)', href: 'https://github.com/cs124-illinois-students/Project-Fall2026-chocolatte-tracy-330718039' },
+    ],
     sections: [
       {
         heading: 'Where it started',
@@ -137,7 +141,7 @@ export const selectedWork = [
   },
   {
     slug: 'marital-rape-study',
-    hero: { src: '', alt: '', slot: 'The paper’s cover page, or a diagram of the method' },
+    hero: { src: '/images/research-title-page.jpg', alt: 'Title page of the paper: Legal Awareness and Rape Myth Acceptance in Marital Rape: A Survey Study among Chinese College Students', caption: 'The paper’s title page' },
     title: 'Legal Awareness and Rape Myth Acceptance in Marital Rape',
     shortTitle: 'Legal Awareness Study',
     // DRAFT
@@ -332,6 +336,64 @@ export const selectedWork = [
   },
 ]
 
+// Full pages for some More Work items, at /work/<slug>. Same shape as selectedWork,
+// but they are not on the homepage or in the Selected Work menu.
+export const workPages = [
+  {
+    slug: 'isense',
+    title: 'iSense',
+    // DRAFT
+    summary:
+      'A mobile web app for comparing walking routes across the UIUC campus by noise, crowds, sunlight, and walking time, for students who find some routes harder to walk than others.',
+    tags: ['React', 'TypeScript', 'Vite', 'Express', 'Google Maps', 'PWA'],
+    meta: [
+      ['Team', 'Four people, Code Ada 2026 Tech for Equity hackathon (24 hours)'],
+      ['Built with', 'Replit Agent'],
+      ['Year', '2026'],
+    ],
+    links: [{ label: 'Code', href: 'https://github.com/chocolatte-tracy/iSense-uiuc' }],
+    sections: [
+      {
+        heading: 'The idea',
+        paragraphs: [
+          'Map apps pick the fastest route. For a student who is sensitive to noise, crowds, or sun, the fastest route is not always the one they can comfortably walk. iSense lets you say what matters to you and then explains which route fits best, and why.',
+        ],
+      },
+      {
+        heading: 'What it does',
+        images: [
+          { src: '/images/isense-preferences.jpg', alt: 'iSense Preferences screen: importance sliders for noise, crowds, sunlight and walking time that add up to 100%, and comfort limits for each', caption: 'How much each factor matters, and how much of it you can take', ratio: '552 / 1200' },
+          { src: '/images/isense-routes.jpg', alt: 'iSense Routes screen: Route A recommended as a provisional match, with other eligible routes and one route outside the comfort limits', caption: 'The recommendation, with the other routes and the reason', ratio: '552 / 1200' },
+        ],
+        list: [
+          'Two separate questions: how much each factor matters (four shares that always add up to 100%, each one lockable), and how much of it feels manageable (a comfort limit for noise, crowds, and sunlight).',
+          'A limit on extra walking time compared with the fastest route.',
+          'A recommended route with the reason it was picked, the other routes that still fit, and the ones outside your limits.',
+          'A “Navigate with Google Maps” link for each route, with waypoints.',
+          'Sunlight counts only in daytime, from the sunrise and sunset times on campus.',
+          'Anonymous community reports of noise and crowds. They are shown as unverified notes and never change the ranking.',
+        ],
+      },
+      // DRAFT: waiting for Siyuan to say which parts she built.
+      { heading: 'My part' },
+      {
+        heading: 'Being honest about the data',
+        paragraphs: [
+          'iSense does not measure noise, crowds, or sunlight. The demo covers one trip, Main Quad to Grainger Engineering Library, with three routes the team researched. Their noise, crowd, and sun values are made-up demo numbers, and the app says so on every screen. The scoring thresholds are guesses that would need user research.',
+        ],
+      },
+      {
+        heading: 'Status',
+        list: [
+          'Prototype. The screenshots here come from the app running on my computer with demo data.',
+          'Live walking routes from the Google Routes API are built but switched off.',
+          'Not checked for accessibility, safe crossings, or entrances, and not tested for navigation on a real phone.',
+        ],
+      },
+    ],
+  },
+]
+
 // The /more page.
 export const moreWork = [
   {
@@ -346,8 +408,32 @@ export const moreWork = [
       'Explore Map with filters, where the reporter’s identity is never sent to the owner.',
       'Match alerts and a scoring rule, tuned with a simulation of 60 stolen scooters and 494 reports. False alerts fell from 15 to 7, but at the default strict threshold it found only 9 of 94 true matches. This feature is in a pull request that has not been merged yet.',
     ],
-    images: [{ src: '', alt: '', slot: 'ScooterTrace: the sighting report steps', ratio: '16 / 9' }],
-    links: [{ label: 'Code', href: 'https://github.com/Sriramnat100/cs124hprojectfa26' }],
+    // Screenshots taken from the main branch running locally with the repo's demo data.
+    images: [
+      { src: '/images/scootertrace-landing.jpg', alt: 'ScooterTrace home page: Your Scooter. Your Identity., above a 3D scooter', caption: 'The home page redesign', ratio: '1800 / 1125' },
+      { src: '/images/scootertrace-step1.jpg', alt: 'Report a sighting, step 1 of 4: add photos of the scooter from two or more angles', caption: 'Step 1 of the sighting report', ratio: '1800 / 1125' },
+      { src: '/images/scootertrace-points.jpg', alt: 'Points page: weekly leaderboard, points for reporting sightings and registering a scooter', caption: 'Points and the weekly leaderboard (demo data)', ratio: '1800 / 1125' },
+    ],
+    links: [
+      { label: 'Open ScooterTrace', href: 'https://scootertrace.northcentralus.cloudapp.azure.com/' },
+      { label: 'Code', href: 'https://github.com/Sriramnat100/cs124hprojectfa26' },
+      { label: 'Match alerts PR (not merged)', href: 'https://github.com/Sriramnat100/cs124hprojectfa26/pull/8' },
+    ],
+  },
+  {
+    title: 'iSense',
+    // DRAFT
+    summary:
+      'A mobile web app, made at a 24-hour hackathon, for comparing campus walking routes by noise, crowds, sunlight, and walking time, instead of speed alone.',
+    team: 'Team of 4 · Code Ada 2026 hackathon · built with Replit Agent',
+    tags: ['React', 'TypeScript', 'Express', 'Google Maps'],
+    details: [],
+    images: [
+      { src: '/images/isense-preferences.jpg', alt: 'iSense Preferences screen: importance sliders and comfort limits', caption: 'Preferences', ratio: '552 / 1200' },
+      { src: '/images/isense-routes.jpg', alt: 'iSense Routes screen: Route A recommended as a provisional match, with other eligible routes below', caption: 'Routes (demo data)', ratio: '552 / 1200' },
+    ],
+    page: '/work/isense',
+    links: [{ label: 'Code', href: 'https://github.com/chocolatte-tracy/iSense-uiuc' }],
   },
   {
     title: 'Illini Day',
@@ -456,7 +542,7 @@ export const timeline = [
     items: [
       { text: 'Built Pathways for my CS 124 independent project.', to: '/work/pathways' },
       { text: 'Built ScooterTrace with a team of three in CS 124 Honors.', to: '/more#scootertrace' },
-      'Built iSense, a sensory-friendly campus walking route planner, with a team of four at a Tech for Equity hackathon.',
+      { text: 'Built iSense, a sensory-friendly campus walking route planner, with a team of four at the Code Ada Tech for Equity hackathon.', to: '/work/isense' },
       { text: 'Played Mrs. Jiang with the Sanjinzhi Theater Club.', to: '/work/theater#secret-love-in-peach-blossom-land-fall-2026' },
     ],
   },

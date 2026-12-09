@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { moreWork } from '../content.js'
 import { hasText } from '../ready.js'
 import Figures from '../components/Figures.jsx'
@@ -28,8 +29,13 @@ export default function MoreWork() {
                 <li key={t}>{t}</li>
               ))}
             </ul>
-            {hasText(w.links) && (
+            {(w.page || hasText(w.links)) && (
               <p className="page-links">
+                {w.page && (
+                  <Link to={w.page} className="button">
+                    Read more →
+                  </Link>
+                )}
                 {w.links.map((l) => (
                   <a key={l.href} href={l.href} target="_blank" rel="noreferrer" className="button">
                     {l.label} ↗
