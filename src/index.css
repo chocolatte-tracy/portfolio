@@ -259,7 +259,7 @@ img { max-width: 100%; display: block; }
 .about-text p:first-child { margin-top: 0; }
 .about-text > p { font-family: var(--font-serif); font-size: clamp(1.3rem, 2.2vw, 1.7rem); line-height: 1.35; }
 .about-text > p.about-skills { font-family: var(--font-body); font-size: 0.95rem; color: var(--muted); }
-.about-photo img { filter: grayscale(1); }
+.about-photo img { object-position: 45% center; }
 .honors h3 { font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 2rem 0 0.5rem; }
 .honors ul { margin: 0; padding: 0; list-style: none; }
 .honors li { padding: 0.4rem 0; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
@@ -519,6 +519,15 @@ img { max-width: 100%; display: block; }
 .questions blockquote { margin: 0 0 0.4rem; font-family: var(--font-serif); font-style: italic; font-size: 1.6rem; line-height: 1.25; }
 .questions a { font-size: 0.85rem; color: var(--muted); text-decoration: none; }
 .questions a:hover { color: var(--accent); }
+
+/* Drawing & design gallery on the Story page */
+.page-section.wide { max-width: none; }
+.drawing-group { margin-top: 2rem; }
+.drawing-group h3 { margin: 0; font-family: var(--font-serif); font-weight: 400; font-size: 1.5rem; }
+.drawing-note { margin: 0.25rem 0 1rem; color: var(--muted); }
+.gallery { columns: 3 14rem; column-gap: 1rem; }
+.gallery .photo { break-inside: avoid; margin-bottom: 1rem; }
+.gallery.count-1 { columns: 1; max-width: 34rem; }
 
 /* ---------- Custom cursor (see components/Cursor.jsx) ---------- */
 html.custom-cursor, html.custom-cursor * { cursor: none !important; }

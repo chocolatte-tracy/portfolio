@@ -18,6 +18,7 @@ function buildItems() {
         .filter((w) => isDev || writingReady(w))
         .map((w) => ({ label: w.title.split(':')[0], to: `/writing/${w.slug}` })),
     },
+    { label: 'Drawing', to: '/story#drawing' },
     { label: 'Skills', to: '/skills' },
     { label: 'About', to: '/#about' },
     { label: 'Contact', to: '/#contact' },

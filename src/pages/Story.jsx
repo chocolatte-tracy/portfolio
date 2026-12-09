@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
-import { about, writing, timeline, questions, storyPhotos } from '../content.js'
+import { about, writing, timeline, questions, storyPhotos, drawing } from '../content.js'
 import Figures from '../components/Figures.jsx'
+import Photo from '../components/Photo.jsx'
 import { hasText, isDev, writingReady } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 
@@ -65,6 +66,21 @@ export default function Story() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section id="drawing" className="page-section wide">
+        <h2>Drawing & design</h2>
+        {drawing.map((group) => (
+          <div key={group.title} className="drawing-group">
+            <h3>{group.title}</h3>
+            <p className="drawing-note">{group.note}</p>
+            <div className={`gallery count-${group.images.length}`}>
+              {group.images.map((img) => (
+                <Photo key={img.src} {...img} />
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
     </div>
   )

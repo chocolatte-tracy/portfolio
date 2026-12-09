@@ -28,8 +28,8 @@ export const about = {
   // Siyuan writes this: at least three sentences, in her own voice.
   paragraphs: [],
   // Put a photo in /public and give its path here, e.g. '/me.jpg'
-  photo: '',
-  photoAlt: '',
+  photo: '/images/portrait.jpg',
+  photoAlt: 'Siyuan outdoors on a sunny day, smiling and adjusting her sunglasses',
   honors: [
     'Ethics Olympiad, National Bronze Medal',
     'NFLS Top Ten Character Award',
@@ -195,7 +195,11 @@ export const selectedWork = [
   },
   {
     slug: 'theater',
-    hero: { src: '', alt: '', slot: 'On stage as Mrs. Jiang' },
+    hero: {
+      src: '/images/finding-neverland-1.jpg',
+      alt: 'Two actors in a scene from Finding Neverland, in front of a projected autumn forest',
+      caption: 'Finding Neverland',
+    },
     title: 'Making Theater Together',
     // DRAFT
     summary: 'Directing, acting, and organizing shows, where the final staging comes out of the whole team’s reading of the play.',
@@ -209,7 +213,7 @@ export const selectedWork = [
       {
         heading: 'Secret Love in Peach Blossom Land, Fall 2026',
         images: [
-          { src: '', alt: '', slot: 'A rehearsal photo', ratio: '3 / 4' },
+          { src: '', alt: '', slot: 'On stage as Mrs. Jiang', ratio: '3 / 4' },
           { src: '', alt: '', slot: 'The program', ratio: '3 / 4' },
         ],
         // DRAFT
@@ -228,8 +232,21 @@ export const selectedWork = [
         ],
       },
       {
+        heading: 'More from the stage',
+        // Siyuan: tell Claude when these were and what you did in each, and a line can go here.
+        images: [
+          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland', ratio: '3 / 2' },
+          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga', ratio: '3 / 2' },
+          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games', ratio: '3 / 2' },
+        ],
+      },
+      {
         heading: 'Earlier work',
-        images: [{ src: '', alt: '', slot: 'The Greatest Showman, full cast', ratio: '16 / 9' }],
+        images: [
+          { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
+          { src: '', alt: '', slot: 'The Greatest Showman, full cast', ratio: '3 / 2' },
+        ],
         list: [
           'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',
           'Organized a seminar with the Mythology Club on women in The Odyssey, The Penelopiad, and EPIC: The Musical.',
@@ -414,7 +431,32 @@ export const questions = [
 
 // A row of photos at the top of the Story page.
 export const storyPhotos = [
-  { src: '', alt: '', slot: 'Something from rehearsal', ratio: '3 / 4' },
-  { src: '', alt: '', slot: 'A place on campus you like', ratio: '3 / 4' },
+  { src: '/images/student-council-speech.jpg', alt: 'Siyuan speaking on stage with a microphone', caption: 'Student council election speech', ratio: '3 / 4' },
+  { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 4' },
   { src: '', alt: '', slot: 'Mulan Huakai, or a page of your notes', ratio: '3 / 4' },
+]
+
+// "Drawing & design" on the Story page.
+export const drawing = [
+  {
+    title: 'Bronze vessels',
+    note: 'Pencil studies of ancient Chinese bronze vessels, mostly drawn on postcards.',
+    images: [
+      { src: '/images/bronze-jia.jpg', alt: 'Pencil drawing of a jia, a three-legged bronze wine vessel', caption: 'Jia 斝' },
+      { src: '/images/bronze-he.jpg', alt: 'Pencil drawing of a he, a bronze wine vessel with a spout and taotie pattern, on an envelope', caption: 'He 盉' },
+      { src: '/images/bronze-gu.jpg', alt: 'Pencil drawing of a tall bronze gu vessel on a postcard', caption: 'Gu 觚' },
+      { src: '/images/bronze-vase.jpg', alt: 'Pencil drawing of a bronze vessel on a postcard' },
+      { src: '/images/bronze-bird.jpg', alt: 'Pencil drawing of a bird-shaped bronze vessel on a postcard' },
+    ],
+  },
+  {
+    title: 'Wuxian',
+    note: 'A copy of Wuxian from The Legend of Hei (罗小黑战记).',
+    images: [{ src: '/images/wuxian.jpg', alt: 'Digital drawing of Wuxian, a long-haired character in white and teal robes' }],
+  },
+  {
+    title: 'A poster for Women’s Day',
+    note: 'I loved the musical SUFFS, so I designed my school’s Women’s Day poster about Inez Milholland.',
+    images: [{ src: '/images/suffs-poster.jpg', alt: 'Purple poster about suffragist Inez Milholland, titled “How long must women wait for liberty?”' }],
+  },
 ]

@@ -58,7 +58,7 @@ export default function ProjectPage() {
       )}
 
       {project.sections.map((s) => {
-        const empty = !hasText(s.paragraphs) && !hasText(s.list)
+        const empty = !hasText(s.paragraphs) && !hasText(s.list) && !hasText(s.images)
         if (empty) {
           return <Draft key={s.heading}>section “{s.heading}”</Draft>
         }
