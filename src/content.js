@@ -254,6 +254,14 @@ export const selectedWork = [
         ],
       },
       {
+        heading: 'The Greatest Showman, my graduation show',
+        paragraphs: ['My graduation production with the musical club I founded: a full staging of The Greatest Showman, which I directed, with 60+ performers and crew and an audience of 300+.'],
+        images: [
+          { src: '/images/greatest-showman-cast.jpg', alt: 'The whole Greatest Showman cast and crew posing together', caption: 'Everyone, cast and crew', ratio: '3 / 2' },
+          { src: '/images/greatest-showman-curtain-call.jpg', alt: 'Siyuan clapping with the cast at the Greatest Showman curtain call', caption: 'Curtain call', ratio: '3 / 2' },
+        ],
+      },
+      {
         heading: 'Finding Neverland, Jan 2026',
         paragraphs: ['I played J. M. Barrie.'],
         images: [
@@ -313,11 +321,9 @@ export const selectedWork = [
         images: [
           { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
           { src: '/images/club-fair.jpg', alt: 'Siyuan and classmates talking with a teacher at a club fair table', caption: 'Club fair', ratio: '3 / 2' },
-          { src: '/images/greatest-showman-cast.jpg', alt: 'The whole Greatest Showman cast and crew posing together', caption: 'The Greatest Showman, everyone', ratio: '3 / 2' },
-          { src: '/images/greatest-showman-curtain-call.jpg', alt: 'Siyuan clapping with the cast at the Greatest Showman curtain call', caption: 'The Greatest Showman, curtain call', ratio: '3 / 2' },
         ],
         list: [
-          'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',
+          'Founded the NFLS-BCA Musical Club.',
           'Organized a seminar with the Mythology Club on women in The Odyssey, The Penelopiad, and EPIC: The Musical.',
           'Directed or helped coordinate 15+ productions over six years.',
         ],
