@@ -254,27 +254,21 @@ export const selectedWork = [
         ],
       },
       {
-        heading: 'More from the stage',
+        heading: 'Finding Neverland, Jan 2026',
+        paragraphs: ['I played J. M. Barrie.'],
         images: [
-          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga, as Circe · Aug 2024', ratio: '3 / 2' },
-          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games, as Hera · Christmas show, Dec 2024', ratio: '3 / 2' },
-          { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
-          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland, as J. M. Barrie · Jan 2026', ratio: '3 / 2' },
-          { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
-          { src: '/images/worth-it.jpg', alt: 'Siyuan seated alone at a wooden desk on stage', caption: 'SUFFS, “Worth It” · May 2026', ratio: '3 / 2' },
-          { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno”, as Pepa · May 2026', ratio: '3 / 2' },
-          { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
-          { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-4.jpg', alt: 'Siyuan as J. M. Barrie in a vest and white shirt, reaching for a microphone stand', caption: 'As J. M. Barrie', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'On stage', ratio: '3 / 2' },
+          { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'The cast', ratio: '3 / 2' },
         ],
       },
       {
-        heading: 'Translation volunteer, backstage',
-        paragraphs: [
-          'I volunteered as a translator for productions of Notre-Dame de Paris and Riverdance, and watched both curtain calls from the wings.',
-        ],
+        heading: '“We Don’t Talk About Bruno”, May 2026',
+        paragraphs: ['I played Pepa.'],
         images: [
-          { src: '/images/notre-dame-backstage.jpg', alt: 'The cast of Notre-Dame de Paris at curtain call, seen from the wings', caption: 'Notre-Dame de Paris · Oct 19–20, 2024', ratio: '1 / 1' },
-          { src: '/images/riverdance-backstage.jpg', alt: 'Riverdance dancers at curtain call, seen through the wings past a stage light', caption: 'Riverdance · Jan 17, 2026', ratio: '1 / 1' },
+          { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: 'As Pepa', ratio: '3 / 2' },
+          { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: 'On stage', ratio: '3 / 2' },
+          { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsal', ratio: '3 / 2' },
         ],
       },
       {
@@ -294,6 +288,25 @@ export const selectedWork = [
           { src: '/images/odysseus-backstage.jpg', alt: 'Siyuan backstage in a white draped costume, making a peace sign', caption: 'Backstage, in costume', ratio: '3 / 2' },
         ],
         paragraphs: ['I played Odysseus in “Dangerous” from EPIC: The Musical.'],
+      },
+      {
+        heading: 'More from the stage',
+        images: [
+          { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga, as Circe · Aug 2024', ratio: '3 / 2' },
+          { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games, as Hera · Christmas show, Dec 2024', ratio: '3 / 2' },
+          { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
+          { src: '/images/worth-it.jpg', alt: 'Siyuan seated alone at a wooden desk on stage', caption: 'SUFFS, “Worth It” · May 2026', ratio: '3 / 2' },
+        ],
+      },
+      {
+        heading: 'Translation volunteer, backstage',
+        paragraphs: [
+          'I volunteered as a translator for productions of Notre-Dame de Paris and Riverdance, and watched both curtain calls from the wings.',
+        ],
+        images: [
+          { src: '/images/notre-dame-backstage.jpg', alt: 'The cast of Notre-Dame de Paris at curtain call, seen from the wings', caption: 'Notre-Dame de Paris · Oct 19–20, 2024', ratio: '1 / 1' },
+          { src: '/images/riverdance-backstage.jpg', alt: 'Riverdance dancers at curtain call, seen through the wings past a stage light', caption: 'Riverdance · Jan 17, 2026', ratio: '1 / 1' },
+        ],
       },
       {
         heading: 'Earlier work',
