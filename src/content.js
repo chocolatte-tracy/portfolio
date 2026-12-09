@@ -278,12 +278,12 @@ export const selectedWork = [
         ],
       },
       {
-        heading: 'Hamilton, May 2025',
+        heading: 'Hamilton, May 30, 2025',
         paragraphs: ['I played Alexander Hamilton.'],
         images: [
           { src: '/images/hamilton-2.jpg', alt: 'Siyuan as Hamilton in a green coat, holding hands with an actor in a cream gown', caption: 'As Alexander Hamilton', ratio: '3 / 2' },
           { src: '/images/hamilton-3.jpg', alt: 'Siyuan as Hamilton, seen from behind, taking the hand of an actor in a blue gown while the ensemble reaches toward them', caption: 'With the ensemble', ratio: '3 / 2' },
-          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'May 30, 2025', ratio: '3 / 2' },
+          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'On stage', ratio: '3 / 2' },
         ],
       },
       {
