@@ -610,3 +610,12 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 .timeline-link:hover { color: var(--accent); text-decoration-color: currentColor; }
 .writing-more-item[lang="zh"] p { line-height: 1.9; font-family: var(--font-body), "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
 .writing-more-item[lang="zh"] h4 { font-family: "Songti SC", "Noto Serif SC", var(--font-serif); }
+.writing-more-item summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 1fr auto; gap: 0.2rem 1rem; align-items: center; }
+.writing-more-item summary::-webkit-details-marker { display: none; }
+.writing-more-item summary .writing-kind { grid-column: 1; }
+.writing-more-title { grid-column: 1; font-family: var(--font-serif); font-size: 1.35rem; }
+.writing-more-item[lang="zh"] .writing-more-title { font-family: "Songti SC", "Noto Serif SC", var(--font-serif); }
+.writing-more-item summary::after { content: '+'; grid-column: 2; grid-row: 1 / span 2; font-size: 1.5rem; color: var(--accent); transition: transform 0.2s; }
+.writing-more-item[open] summary::after { transform: rotate(45deg); }
+.writing-more-item summary:hover .writing-more-title { color: var(--accent); }
+.writing-more-body { padding-top: 1rem; }

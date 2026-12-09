@@ -80,13 +80,17 @@ export default function Story() {
           <div id="writing-more" className="writing-more">
             <h3>More</h3>
             {writingMore.map((m) => (
-              <article key={m.title} className="writing-more-item" lang={m.lang}>
-                <p className="writing-kind">{[m.kind, m.date].filter(Boolean).join(' · ')}</p>
-                <h4>{m.title}</h4>
-                {(m.text || []).map((t, i) => <p key={i}>{t}</p>)}
-                {m.to && <Link className="timeline-link" to={m.to}>{m.linkLabel || 'Read more'} →</Link>}
-                {m.href && <a href={m.href} target="_blank" rel="noreferrer">{m.linkLabel || 'Read more'} ↗</a>}
-              </article>
+              <details key={m.title} className="writing-more-item" lang={m.lang}>
+                <summary>
+                  <span className="writing-kind">{[m.kind, m.date].filter(Boolean).join(' · ')}</span>
+                  <span className="writing-more-title">{m.title}</span>
+                </summary>
+                <div className="writing-more-body">
+                  {(m.text || []).map((t, i) => <p key={i}>{t}</p>)}
+                  {m.to && <Link className="timeline-link" to={m.to}>{m.linkLabel || 'Read more'} →</Link>}
+                  {m.href && <a href={m.href} target="_blank" rel="noreferrer">{m.linkLabel || 'Read more'} ↗</a>}
+                </div>
+              </details>
             ))}
           </div>
         ) : (

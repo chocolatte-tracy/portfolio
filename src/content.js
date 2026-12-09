@@ -489,17 +489,6 @@ export const timeline = [
 // Only add pieces Siyuan has chosen to publish. Empty list = section hidden on the live site.
 export const writingMore = [
   {
-    kind: 'Short essay · in Chinese',
-    title: '幸福的秘诀是爱本身',
-    lang: 'zh',
-    text: [
-      '常常被这个世界对我的温柔震撼到。何德何能遇到这么好的你、这么好的老师教授同学学长学弟学妹、这么好的大家。',
-      'cc说的没错。我确实是在无时无刻感到幸福着。',
-      '我幸福的秘诀是爱本身。',
-      '总有人愿意无条件的帮助我🥺怎么能这么好。我时常愧于没有回馈给他们同样分量的爱。这世界对我慷慨而包容，好像世间一切都能在我面前展开，而许诺我更好的明天。我仍在学着去爱别人。我足够爱爱我的这些人吗。',
-    ],
-  },
-  {
     kind: 'Field note · in Chinese',
     title: '东沙各庄的木兰花开',
     lang: 'zh',
@@ -513,6 +502,17 @@ export const writingMore = [
     ],
     to: '/writing/field-note',
     linkLabel: 'Read the English field note',
+  },
+  {
+    kind: 'Short essay · in Chinese',
+    title: '幸福的秘诀是爱本身',
+    lang: 'zh',
+    text: [
+      '常常被这个世界对我的温柔震撼到。何德何能遇到这么好的你、这么好的老师教授同学学长学弟学妹、这么好的大家。',
+      'cc说的没错。我确实是在无时无刻感到幸福着。',
+      '我幸福的秘诀是爱本身。',
+      '总有人愿意无条件的帮助我🥺怎么能这么好。我时常愧于没有回馈给他们同样分量的爱。这世界对我慷慨而包容，好像世间一切都能在我面前展开，而许诺我更好的明天。我仍在学着去爱别人。我足够爱爱我的这些人吗。',
+    ],
   },
   {
     kind: 'Reading notes · in Chinese',
