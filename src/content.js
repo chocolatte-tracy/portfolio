@@ -27,7 +27,7 @@ export const person = {
 export const about = {
   // Siyuan's own words, 2026-12-08.
   paragraphs: [
-    'I tend to start with a question I can’t leave alone. At UIUC, trying to make sense of degree requirements led me to build Pathways; in high school, questions about gender and law led me to survey college students in Nanjing. Theater gives me another way to explore what happens when someone else sees the same story differently. I like making things with other people and letting what I learn change my first idea.',
+    'I’m Siyuan (Tracy) Wang, and I tend to start with a question I can’t leave alone. At UIUC, trying to make sense of degree requirements led me to build Pathways; in high school, questions about gender and law led me to survey college students in Nanjing. Theater gives me another way to explore what happens when someone else sees the same story differently. I like making things with other people and letting what I learn change my first idea.',
   ],
   // Put a photo in /public and give its path here, e.g. '/me.jpg'
   photo: '/images/portrait.jpg',
