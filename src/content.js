@@ -464,7 +464,12 @@ export const moreWork = [
       'I proposed self-service bread and cookies instead. Students could grab something between exams, and, surprisingly, our profits went up.',
       'When a student asked for hot milk, we bought a microwave so students could heat their own drinks without extra staff. Soon they were warming their lunches there too.',
     ],
-    images: [{ src: '', alt: '', slot: 'The Coffee Station, or its menu', ratio: '16 / 9' }],
+    images: [
+      { src: '/images/coffee-station-team.jpg', alt: 'Five students around a desk, raising small paper cups of coffee', caption: 'The Coffee Station team', ratio: '1320 / 731', className: 'figure-wide' },
+      { src: '/images/coffee-station-menu.jpg', alt: 'Bilingual coffee menu: Americano, Latte, Green Bean Latte, Matcha with Jasmine Tea, and a note on the beans', caption: 'Our menu', ratio: '1 / 1', position: 'top' },
+      { src: '/images/coffee-station-setup.jpg', alt: 'An espresso machine, cups and supplies set out on school desks by a window', caption: 'The station by the window', ratio: '1 / 1' },
+      { src: '/images/coffee-station-drink.jpg', alt: 'A sparkling drink in a clear cup on a table by the window', caption: 'A drink on the table', ratio: '1 / 1', position: '65% center' },
+    ],
     links: [],
   },
 ]

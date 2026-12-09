@@ -624,3 +624,7 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
 .writing-more-item[open] summary::after { transform: rotate(45deg); }
 .writing-more-item summary:hover .writing-more-title { color: var(--accent); }
 .writing-more-body { padding-top: 1rem; }
+
+/* A figure group that opens with one large image, then a row of three below. */
+.figures:has(> .figure-wide) { grid-template-columns: repeat(3, 1fr); }
+.figures .figure-wide { grid-column: 1 / -1; }
