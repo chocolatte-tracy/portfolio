@@ -235,12 +235,21 @@ export const selectedWork = [
       },
       {
         heading: 'Penelope, in “The Challenge”',
-        images: [{ src: '', alt: '', slot: 'Penelope under the spotlight, suitors in red', ratio: '16 / 9' }],
         // DRAFT, condensed from Siyuan's own essay
         paragraphs: [
           'In my high school musical club, I directed “The Challenge” from EPIC: The Musical. At first I pictured Penelope seated on a high platform, looking down at the suitors to show her authority.',
           'The actress playing Penelope pointed out that, despite being queen, she had no power to drive them away. We kept the platform, but had Penelope confront the suitors before slowly climbing the steps. Our lighting designer proposed a spotlight on her against the red-lit suitors.',
           'This was not the Penelope I had first imagined. The actress’s reading reshaped the staging, and the lighting designer’s idea gave it a picture.',
+          'The cue sheet for the show set every light and stage move against the lyrics:',
+        ],
+        list: [
+          'A white spotlight follows Penelope from beginning to end.',
+          'The left lights go out. Extras clear the table and lay the bow and arrows at center stage.',
+          'Blue lights flash across the room for the storm.',
+          'Penelope walks to center and picks up the bow. The flashing stops, leaving only her spotlight.',
+          'The suitors enter under alternating red lights, while the spotlight stays on Penelope.',
+          'Marked words in the lyrics each get one red flash. Between them, the red stays on.',
+          'The stairs are pushed on from backstage. The red goes out, and the spotlight follows Penelope alone as she climbs.',
         ],
       },
       {
@@ -255,6 +264,7 @@ export const selectedWork = [
           { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno”, as Pepa · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
+          { src: '/images/hamlet.jpg', alt: 'Siyuan in a green coat pointing a finger at an actor in a white gown', caption: 'Hamlet', ratio: '3 / 2' },
         ],
       },
       {
@@ -271,6 +281,7 @@ export const selectedWork = [
         heading: 'Earlier work',
         images: [
           { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 2' },
+          { src: '/images/club-fair.jpg', alt: 'Siyuan and classmates talking with a teacher at a club fair table', caption: 'Club fair', ratio: '3 / 2' },
           { src: '/images/greatest-showman-cast.jpg', alt: 'The whole Greatest Showman cast and crew posing together', caption: 'The Greatest Showman, everyone', ratio: '3 / 2' },
           { src: '/images/greatest-showman-curtain-call.jpg', alt: 'Siyuan clapping with the cast at the Greatest Showman curtain call', caption: 'The Greatest Showman, curtain call', ratio: '3 / 2' },
           { src: '/images/odysseus-backstage.jpg', alt: 'Siyuan backstage in a white draped costume, making a peace sign', caption: 'Backstage as Odysseus, EPIC: The Musical, “Dangerous”', ratio: '3 / 2' },
