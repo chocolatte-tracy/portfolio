@@ -252,7 +252,7 @@ export const selectedWork = [
           { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland, as J. M. Barrie · Jan 2026', ratio: '3 / 2' },
           { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
           { src: '/images/worth-it.jpg', alt: 'Siyuan seated alone at a wooden desk on stage', caption: 'SUFFS, “Worth It” · May 2026', ratio: '3 / 2' },
-          { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
+          { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno”, as Pepa · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
         ],
