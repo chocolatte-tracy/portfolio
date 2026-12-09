@@ -258,6 +258,7 @@ export const selectedWork = [
         images: [
           { src: '/images/circe-saga.jpg', alt: 'A performer in a flower crown with arms open above two seated performers', caption: 'EPIC: The Musical, Circe Saga, as Circe · Aug 2024', ratio: '3 / 2' },
           { src: '/images/god-games.jpg', alt: 'Two performers in Greek-style costumes facing each other', caption: 'EPIC: The Musical, God Games, as Hera · Christmas show, Dec 2024', ratio: '3 / 2' },
+          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'Hamilton, as Alexander Hamilton · May 30, 2025', ratio: '3 / 2' },
           { src: '/images/red-and-black-julien.jpg', alt: 'Siyuan in a vest and white shirt walking hand in hand with a performer in a pink gown', caption: 'Le Rouge et le Noir, as Julien · Christmas show, Dec 2025', ratio: '3 / 2' },
           { src: '/images/finding-neverland-2.jpg', alt: 'Two actors greeting each other on a dark stage', caption: 'Finding Neverland, as J. M. Barrie · Jan 2026', ratio: '3 / 2' },
           { src: '/images/finding-neverland-3.jpg', alt: 'The cast reaching out together on stage', caption: 'Finding Neverland · Jan 2026', ratio: '3 / 2' },
@@ -265,7 +266,6 @@ export const selectedWork = [
           { src: '/images/bruno-1.jpg', alt: 'Siyuan in a yellow dress on stage with other performers', caption: '“We Don’t Talk About Bruno”, as Pepa · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-2.jpg', alt: 'Siyuan in a yellow dress pointing upward beside two performers', caption: '“We Don’t Talk About Bruno” · May 2026', ratio: '3 / 2' },
           { src: '/images/bruno-rehearsal.jpg', alt: 'The cast rehearsing in a classroom', caption: 'Rehearsing “Bruno”', ratio: '3 / 2' },
-          { src: '/images/hamilton.jpg', alt: 'Siyuan as Hamilton in a green coat, pointing a finger at an actor in a white gown', caption: 'Hamilton, as Alexander Hamilton', ratio: '3 / 2' },
         ],
       },
       {
@@ -332,7 +332,7 @@ export const moreWork = [
     details: [
       'Spotting a clash between the CodeAda hackathon and my Statistics discussion a week and a half early let me switch sections with my TA’s help.',
     ],
-    images: [{ src: '', alt: '', slot: 'Illini Day: a week in the calendar', ratio: '16 / 9' }],
+    images: [{ src: '/images/illini-day.jpg', alt: 'Illini Day week view: classes, meals and campus events laid out by day, with a sidebar for calendars and a home base', caption: 'A week in Illini Day', ratio: '1800 / 926' }],
     links: [
       { label: 'Open Illini Day', href: 'https://illini-day-planner.xdfvvb7ymf.chatgpt.site/' },
       { label: 'Code', href: 'https://github.com/chocolatte-tracy/Illini-day' },
