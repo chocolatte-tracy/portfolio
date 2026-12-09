@@ -3,6 +3,7 @@ import { person, about, skills, selectedWork } from '../content.js'
 import { hasText } from '../ready.js'
 import Marquee from '../components/Marquee.jsx'
 import Draft from '../components/Draft.jsx'
+import Photo from '../components/Photo.jsx'
 
 function Intro() {
   return (
@@ -53,11 +54,7 @@ function About() {
             </div>
           )}
         </div>
-        {about.photo ? (
-          <img className="about-photo" src={about.photo} alt={about.photoAlt} />
-        ) : (
-          <Draft>photo, in content.js → about.photo</Draft>
-        )}
+        <Photo className="about-photo" src={about.photo} alt={about.photoAlt} ratio="4 / 5" slot="A portrait of you" />
       </div>
     </section>
   )
@@ -67,7 +64,6 @@ function ProjectCard({ project, index }) {
   return (
     <Link to={`/work/${project.slug}`} className="card">
       <span className="card-number">{String(index + 1).padStart(2, '0')}</span>
-      {project.image && <img className="card-image" src={project.image} alt="" />}
       <h3 className="card-title">{project.title}</h3>
       <p className="card-summary">{project.summary}</p>
       <ul className="tags">
@@ -75,6 +71,7 @@ function ProjectCard({ project, index }) {
           <li key={t}>{t}</li>
         ))}
       </ul>
+      {project.hero && <Photo className="card-image" ratio="4 / 3" {...project.hero} caption={undefined} />}
       <span className="card-arrow" aria-hidden="true">
         →
       </span>

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { about, writing, timeline, questions } from '../content.js'
+import { about, writing, timeline, questions, storyPhotos } from '../content.js'
+import Figures from '../components/Figures.jsx'
 import { hasText, isDev, writingReady } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 
@@ -19,6 +20,8 @@ export default function Story() {
           <Draft>About, in content.js → about.paragraphs</Draft>
         )}
       </section>
+
+      <Figures images={storyPhotos} />
 
       <section className="page-section">
         <h2>Questions I keep returning to</h2>

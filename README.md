@@ -10,6 +10,12 @@ npm run dev      # http://localhost:5173, shows notes where content is still mis
 npm run build    # the production site in dist/
 ```
 
+## Adding a photo
+
+1. Put the file in `public/images/`, e.g. `public/images/me.jpg`.
+2. In `src/content.js`, find the empty slot (search for `src: ''`) and set `src: '/images/me.jpg'` and a short `alt` describing the photo.
+3. Before submitting, set `SHOW_PHOTO_SLOTS = false` at the top of `src/content.js` so any slot still empty disappears.
+
 ## Where things are
 
 - `src/content.js`: every word on the site. Edit this file to change text, links, projects, and writing.

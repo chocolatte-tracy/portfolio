@@ -11,6 +11,10 @@
 // Lines marked DRAFT were written by Claude from Siyuan's materials and
 // are waiting for her to rewrite them in her own words.
 
+// While true, every photo that hasn't been added yet shows as a framed empty slot.
+// Set to false before submitting: empty slots then disappear (the rubric says no placeholders).
+export const SHOW_PHOTO_SLOTS = true
+
 export const person = {
   name: 'Siyuan Wang',
   role: 'Freshman at UIUC',
@@ -67,6 +71,7 @@ export const skills = [
 export const selectedWork = [
   {
     slug: 'pathways',
+    hero: { src: '', alt: '', slot: 'Pathways: the four-year plan page' },
     title: 'Pathways',
     // DRAFT
     summary:
@@ -89,6 +94,10 @@ export const selectedWork = [
       },
       {
         heading: 'What it does',
+        images: [
+          { src: '', alt: '', slot: 'A course page, with GPA history and the syllabus source link' },
+          { src: '', alt: '', slot: 'The weekly schedule builder' },
+        ],
         list: [
           'Browse about 5,900 courses with descriptions, credit hours, prerequisites, Gen Ed categories, and past GPAs where data exists.',
           'Exam and grading breakdowns for some courses, taken from public syllabi with a link to the source. Topic tags that were inferred automatically are labeled as inferred.',
@@ -101,6 +110,7 @@ export const selectedWork = [
       },
       {
         heading: 'Every fact needs a source',
+        images: [{ src: '', alt: '', slot: 'A “No GPA data” or “can’t fit this course” message' }],
         // DRAFT
         paragraphs: [
           'Each major requirement is checked line by line against the 2026–27 catalog. Each GPA comes from real grade data. When a course has no GPA data, the page says “No GPA data” rather than showing a guess.',
@@ -127,6 +137,7 @@ export const selectedWork = [
   },
   {
     slug: 'marital-rape-study',
+    hero: { src: '', alt: '', slot: 'The paper’s cover page, or a diagram of the method' },
     title: 'Legal Awareness and Rape Myth Acceptance in Marital Rape',
     shortTitle: 'Legal Awareness Study',
     // DRAFT
@@ -184,6 +195,7 @@ export const selectedWork = [
   },
   {
     slug: 'theater',
+    hero: { src: '', alt: '', slot: 'On stage as Mrs. Jiang' },
     title: 'Making Theater Together',
     // DRAFT
     summary: 'Directing, acting, and organizing shows, where the final staging comes out of the whole team’s reading of the play.',
@@ -196,6 +208,10 @@ export const selectedWork = [
     sections: [
       {
         heading: 'Secret Love in Peach Blossom Land, Fall 2026',
+        images: [
+          { src: '', alt: '', slot: 'A rehearsal photo', ratio: '3 / 4' },
+          { src: '', alt: '', slot: 'The program', ratio: '3 / 4' },
+        ],
         // DRAFT
         paragraphs: [
           'With the Sanjinzhi Theater Club at UIUC, we performed excerpts from Secret Love in Peach Blossom Land. I played Mrs. Jiang.',
@@ -203,6 +219,7 @@ export const selectedWork = [
       },
       {
         heading: 'Penelope, in “The Challenge”',
+        images: [{ src: '', alt: '', slot: 'Penelope under the spotlight, suitors in red', ratio: '16 / 9' }],
         // DRAFT, condensed from Siyuan's own essay
         paragraphs: [
           'In my high school musical club, I directed “The Challenge” from EPIC: The Musical. At first I pictured Penelope seated on a high platform, looking down at the suitors to show her authority.',
@@ -212,6 +229,7 @@ export const selectedWork = [
       },
       {
         heading: 'Earlier work',
+        images: [{ src: '', alt: '', slot: 'The Greatest Showman, full cast', ratio: '16 / 9' }],
         list: [
           'Founded the NFLS-BCA Musical Club and directed a full production of The Greatest Showman with 60+ performers and crew, for an audience of 300+.',
           'Organized a seminar with the Mythology Club on women in The Odyssey, The Penelopiad, and EPIC: The Musical.',
@@ -236,6 +254,7 @@ export const moreWork = [
       'Explore Map with filters, where the reporter’s identity is never sent to the owner.',
       'Match alerts and a scoring rule, tuned with a simulation of 60 stolen scooters and 494 reports. False alerts fell from 15 to 7, but at the default strict threshold it found only 9 of 94 true matches. This feature is in a pull request that has not been merged yet.',
     ],
+    images: [{ src: '', alt: '', slot: 'ScooterTrace: the sighting report steps', ratio: '16 / 9' }],
     links: [{ label: 'Code', href: 'https://github.com/Sriramnat100/cs124hprojectfa26' }],
   },
   {
@@ -248,6 +267,7 @@ export const moreWork = [
     details: [
       'Spotting a clash between the CodeAda hackathon and my Statistics discussion a week and a half early let me switch sections with my TA’s help.',
     ],
+    images: [{ src: '', alt: '', slot: 'Illini Day: a week in the calendar', ratio: '16 / 9' }],
     links: [
       { label: 'Open Illini Day', href: 'https://illini-day-planner.xdfvvb7ymf.chatgpt.site/' },
       { label: 'Code', href: 'https://github.com/chocolatte-tracy/Illini-day' },
@@ -266,6 +286,7 @@ export const moreWork = [
       'I proposed self-service bread and cookies instead. Students could grab something between exams, and, surprisingly, our profits went up.',
       'When a student asked for hot milk, we bought a microwave so students could heat their own drinks without extra staff. Soon they were warming their lunches there too.',
     ],
+    images: [{ src: '', alt: '', slot: 'The Coffee Station, or its menu', ratio: '16 / 9' }],
     links: [],
   },
 ]
@@ -389,4 +410,11 @@ export const questions = [
     q: 'Why couldn’t I access everything from my phone?',
     from: { label: 'Illini Day', to: '/more#illini-day' },
   },
+]
+
+// A row of photos at the top of the Story page.
+export const storyPhotos = [
+  { src: '', alt: '', slot: 'Something from rehearsal', ratio: '3 / 4' },
+  { src: '', alt: '', slot: 'A place on campus you like', ratio: '3 / 4' },
+  { src: '', alt: '', slot: 'Mulan Huakai, or a page of your notes', ratio: '3 / 4' },
 ]

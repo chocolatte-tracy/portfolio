@@ -2,22 +2,9 @@ import { Link, useParams } from 'react-router-dom'
 import { selectedWork } from '../content.js'
 import { hasText } from '../ready.js'
 import Draft from '../components/Draft.jsx'
+import Figures from '../components/Figures.jsx'
+import Photo from '../components/Photo.jsx'
 import NotFound from './NotFound.jsx'
-
-// Screenshots and photos: put files in /public/images and list them in content.js
-// as images: [{ src: '/images/pathways-plan.png', alt: '...', caption: '...' }]
-export function Figures({ images }) {
-  return (
-    <div className="figures">
-      {images.map((img) => (
-        <figure key={img.src}>
-          <img src={img.src} alt={img.alt} loading="lazy" />
-          {img.caption && <figcaption>{img.caption}</figcaption>}
-        </figure>
-      ))}
-    </div>
-  )
-}
 
 // One template for every Selected Work page. The words come from content.js.
 export default function ProjectPage() {
@@ -60,6 +47,8 @@ export default function ProjectPage() {
           ))}
         </p>
       )}
+
+      {project.hero && <Photo className="page-hero" ratio="16 / 9" {...project.hero} />}
 
       {project.bigNumber && (
         <figure className="big-number">

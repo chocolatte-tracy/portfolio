@@ -1,6 +1,6 @@
 import { moreWork } from '../content.js'
 import { hasText } from '../ready.js'
-import { Figures } from './ProjectPage.jsx'
+import Figures from '../components/Figures.jsx'
 
 const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 
