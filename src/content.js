@@ -260,7 +260,12 @@ export const moreWork = [
       'A student-run coffee station at my high school that I ran with four friends. During exam season we swapped coffee for self-serve bread and cookies, and later added a microwave so students could heat their own drinks and lunches.',
     team: 'Team of 5 · high school',
     tags: ['Operations', 'Listening to customers'],
-    details: [],
+    // From Siyuan's HIA essay.
+    details: [
+      'During winter finals, one friend had only ten minutes between two exams and no time for lunch, and none of us could make coffee every day while studying.',
+      'I proposed self-service bread and cookies instead. Students could grab something between exams, and, surprisingly, our profits went up.',
+      'When a student asked for hot milk, we bought a microwave so students could heat their own drinks without extra staff. Soon they were warming their lunches there too.',
+    ],
     links: [],
   },
 ]
@@ -362,5 +367,26 @@ export const timeline = [
     when: 'Grades 7–12',
     where: 'NFLS and NFLS-BCA, Nanjing',
     items: ['Culture & Arts Representative. Directed or helped coordinate 15+ productions.'],
+  },
+]
+
+// "Questions I keep returning to" on the Story page.
+// Each one is quoted exactly from Siyuan's own writing, with a link to where it comes from.
+export const questions = [
+  {
+    q: 'Why do so many such stories have the heroine simply “return” to womanhood once she is unmasked?',
+    from: { label: 'Mo Yanqing', to: '/writing/mo-yanqing' },
+  },
+  {
+    q: 'Why did she have to be intelligent or independent for me to admire her?',
+    from: { label: 'Looking for Penelope', to: '/writing/penelope' },
+  },
+  {
+    q: 'But who gets to define that goal?',
+    from: { label: 'Looking for Penelope', to: '/writing/penelope' },
+  },
+  {
+    q: 'Why couldn’t I access everything from my phone?',
+    from: { label: 'Illini Day', to: '/more#illini-day' },
   },
 ]

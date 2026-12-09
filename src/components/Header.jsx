@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import Menu from './Menu.jsx'
 import { person } from '../content.js'
@@ -24,6 +24,28 @@ function Moon() {
 
 export default function Header({ mode }) {
   const [menuOpen, setMenuOpen] = useState(false)
+  const zone = useRef(null)
+  const closeTimer = useRef(null)
+
+  // With a mouse, the menu closes by itself once the pointer leaves the button
+  // and the panel. A short delay forgives a quick slip past the edge.
+  const onLeave = (e) => {
+    if (e.pointerType !== 'mouse') return
+    closeTimer.current = setTimeout(() => setMenuOpen(false), 250)
+  }
+  const onEnter = () => clearTimeout(closeTimer.current)
+
+  // A click or tap anywhere outside the menu also closes it (useful on phones).
+  useEffect(() => {
+    if (!menuOpen) return
+    const onDown = (e) => {
+      if (!zone.current.contains(e.target)) setMenuOpen(false)
+    }
+    document.addEventListener('pointerdown', onDown)
+    return () => document.removeEventListener('pointerdown', onDown)
+  }, [menuOpen])
+
+  useEffect(() => () => clearTimeout(closeTimer.current), [])
 
   return (
     <header className="header">
@@ -41,19 +63,21 @@ export default function Header({ mode }) {
         {person.name}
       </Link>
 
-      <button
-        className={`menu-button ${menuOpen ? 'open' : ''}`}
-        onClick={() => setMenuOpen(!menuOpen)}
-        aria-expanded={menuOpen}
-        aria-controls="site-menu"
-        aria-label={menuOpen ? 'Close menu' : 'Open menu'}
-      >
-        <span />
-        <span />
-        <span />
-      </button>
+      <div ref={zone} className="menu-zone" onPointerLeave={onLeave} onPointerEnter={onEnter}>
+        <button
+          className={`menu-button ${menuOpen ? 'open' : ''}`}
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-expanded={menuOpen}
+          aria-controls="site-menu"
+          aria-label={menuOpen ? 'Close menu' : 'Open menu'}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
 
-      <Menu open={menuOpen} onClose={() => setMenuOpen(false)} />
+        <Menu open={menuOpen} onClose={() => setMenuOpen(false)} />
+      </div>
     </header>
   )
 }

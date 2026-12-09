@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { about, writing, timeline } from '../content.js'
+import { about, writing, timeline, questions } from '../content.js'
 import { hasText, isDev, writingReady } from '../ready.js'
 import Draft from '../components/Draft.jsx'
 
@@ -18,6 +18,18 @@ export default function Story() {
         ) : (
           <Draft>About, in content.js → about.paragraphs</Draft>
         )}
+      </section>
+
+      <section className="page-section">
+        <h2>Questions I keep returning to</h2>
+        <ul className="questions">
+          {questions.map((item) => (
+            <li key={item.q}>
+              <blockquote>{item.q}</blockquote>
+              <Link to={item.from.to}>from {item.from.label} →</Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="page-section">
