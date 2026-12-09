@@ -213,12 +213,24 @@ export const selectedWork = [
       {
         heading: 'Secret Love in Peach Blossom Land, Fall 2026',
         images: [
-          { src: '', alt: '', slot: 'On stage as Mrs. Jiang', ratio: '3 / 4' },
-          { src: '', alt: '', slot: 'The program', ratio: '3 / 4' },
+          { src: '/images/peach-blossom-stage-1.jpg', alt: 'Siyuan as Mrs. Jiang in a white cardigan, standing beside an actor in a nurse’s cap', caption: 'On stage as Mrs. Jiang', ratio: '3 / 4' },
+          { src: '/images/peach-blossom-stage-2.jpg', alt: 'Siyuan as Mrs. Jiang alone under a spotlight', caption: 'On stage as Mrs. Jiang', ratio: '3 / 4' },
+          { src: '/images/peach-blossom-polaroid.jpg', alt: 'A Polaroid of Siyuan in Mrs. Jiang’s costume, making a peace sign', caption: 'A Polaroid in Mrs. Jiang’s costume', ratio: '3 / 4' },
         ],
         // DRAFT
         paragraphs: [
           'With the Sanjinzhi Theater Club at UIUC, we performed excerpts from Secret Love in Peach Blossom Land. I played Mrs. Jiang.',
+        ],
+      },
+      {
+        heading: 'Behind the scenes',
+        images: [
+          { src: '/images/peach-blossom-curtain-call.jpg', alt: 'The cast at curtain call under falling confetti, with 完 projected on the wall', caption: 'Curtain call', ratio: '4 / 3' },
+          { src: '/images/peach-blossom-company-1.jpg', alt: 'Cast, crew and audience gathered on the stage floor after the show', caption: 'After the show', ratio: '4 / 3' },
+          { src: '/images/peach-blossom-hands-in.jpg', alt: 'The company with hands stacked in a circle', caption: 'Hands in', ratio: '4 / 3' },
+          { src: '/images/peach-blossom-backstage.jpg', alt: 'Four cast members waving from behind the set', caption: 'Backstage', ratio: '4 / 3' },
+          { src: '/images/peach-blossom-film.jpg', alt: 'A film photo of five cast members sitting together with scripts', caption: 'On film', ratio: '4 / 3' },
+          { src: '/images/peach-blossom-circle.jpg', alt: 'The company sitting in a circle in the theater', caption: 'The company in a circle', ratio: '4 / 3' },
         ],
       },
       {
@@ -433,7 +445,7 @@ export const questions = [
 export const storyPhotos = [
   { src: '/images/student-council-speech.jpg', alt: 'Siyuan speaking on stage with a microphone', caption: 'Student council election speech', ratio: '3 / 4' },
   { src: '/images/musical-club-recruitment.jpg', alt: 'Musical Club members waving at their recruitment table', caption: 'Musical Club recruitment day', ratio: '3 / 4' },
-  { src: '', alt: '', slot: 'Mulan Huakai, or a page of your notes', ratio: '3 / 4' },
+  { src: '/images/hosting.jpg', alt: 'Siyuan in a black blazer holding a microphone and cue cards in front of a blue curtain', caption: 'Hosting', ratio: '3 / 4' },
 ]
 
 // "Drawing & design" on the Story page.

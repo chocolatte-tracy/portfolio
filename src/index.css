@@ -592,3 +592,7 @@ html.custom-cursor .cursor-dot, html.custom-cursor .cursor-ring { display: block
   html { scroll-behavior: auto; }
 }
 [id] { scroll-margin-top: 5rem; }
+
+/* Larger photo sets (6 photos) */
+.figures.count-6 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 720px) { .figures.count-6 { grid-template-columns: 1fr 1fr; } }
